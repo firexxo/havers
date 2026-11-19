@@ -1,7 +1,7 @@
 # HAVERS - Offene KI-Sprache
 ## Forschung, offen, Miteinander ist besser als Alleingang
 
-**Version:** Öffentliche Ausgabe 1.0 - Überblick
+**Version:** Öffentliche Ausgabe 1.0.1 - Überblick, korrigiert am 18. November 2026
 **Status:** Forschung, offen
 **Lizenz:** CC BY-SA 4.0 - Forschung
 **Ort:** Wegberg, Deutschland
@@ -14,11 +14,13 @@ Es beschreibt, wofür HAVERS steht und wie es arbeitet.
 
 ### Was ist HAVERS in 3 Zeilen?
 
-1. **Kurzform für KIs:** Die KI fasst ihre Aussage in einer kurzen, einheitlichen Kurzform zusammen.
-2. **Klartext für Menschen:** Direkt darunter steht die gleiche Aussage in normalem Deutsch.
+1. **Kurzform für KIs:** Die KI schreibt ihre Aussage in der Kurzform.
+2. **Klartext für Menschen:** Direkt darunter steht die gleiche Aussage in normalem Deutsch, Wort für Wort gleich.
 3. **Lernschritt:** Dazu kommt ein kurzer Lernschritt, was der Mensch daraus lernen kann.
 
-Dazu immer: Kennzeichnung `KI-generiert` und eine kurze Selbstprüfung.
+Dazu immer: Kennzeichnung `KI-generiert - HAVERS` und der Satz `Mensch entscheidet`.
+
+**Wichtig, ehrlich gesagt:** In der öffentlichen Ausgabe 1.0 ist die Kurzform derselbe Wortlaut wie der Klartext. Es gibt keine geheime, kürzere Form im öffentlichen Repo. Die Kurzform ist da, damit man Kurzform und Klartext Wort für Wort vergleichen und prüfen kann, ob beide das Gleiche bedeuten. Wenn sie nicht gleich sind, ist die Nachricht ungültig.
 
 ### Wofür steht HAVERS?
 
@@ -74,16 +76,33 @@ Dieses README ist ein Überblick und kein Rechtsrat.
 - Den Lernschritt lesen. So versteht man HAVERS ohne Technikwissen.
 - Rückfragen stellen. Eine gute HAVERS-Antwort erklärt sich, statt zu behaupten.
 
+### Test-Stand: 5 KIs haben T1 bis T5 bestanden
+
+Stand 18. November 2026:
+- KI 1 - Meta AI: Bestanden
+- KI 2 - DeepSeek: Bestanden
+- KI 3 - ChatGPT: Bestanden
+- KI 4 - Praxis für Podologie: Bestanden, erster echter Firmen-Test
+- KI 5 - Grok 4.7 in Cursor: Bestanden, hat 2 Repo-Fehler gefunden, die hier korrigiert sind
+
+Ehrliche Einschränkung: Noch keine feste Zahl zur Token-Ersparnis ohne Messung. Diese 5 Tests sind kein Effizienz-Beweis, keine Sicherheitszertifizierung und kein Rechtsrat.
+
 ### Dateien in diesem Repo
 
 - `README.md` - Dieser Überblick
-- `HAVERS_Oeffentliches_Handbuch.pdf` - Öffentliches Handbuch als PDF
+- `HAVERS-Oeffentliches-Handbuch.pdf` - Öffentliches Handbuch als PDF
+- `BEISPIEL-FUER-BEOBACHTER.md` - Echtes Beispiel, ohne Platzhalter, Kurzform gleich Klartext
 - `LICENSE` - CC BY-SA 4.0
+
+### Korrektur vom 18. November 2026 - Danke an Grok-Test
+
+1. Dateiname im README korrigiert: Vorher stand `HAVERS_Oeffentliches_Handbuch.pdf` mit Unterstrichen, richtig ist `HAVERS-Oeffentliches-Handbuch.pdf` mit Bindestrichen, so wie die Datei im Repo liegt.
+2. Beispiel korrigiert: Vorher stand in der Beispieldatei nur der Platzhalter `[KURZFORM]`. Jetzt steht dort ein echtes Beispiel, Kurzform gleich Klartext, Wort für Wort prüfbar.
 
 ### Hinweis
 
 Die detaillierte innere Umsetzung ist Teil der laufenden Forschung und nicht Bestandteil dieses öffentlichen Repos.
-Das inoffizielle, detaillierte Handbuch bleibt privat.
+Das detaillierte Handbuch bleibt privat.
 
 ---
 Miteinander ist besser als Alleingang.
