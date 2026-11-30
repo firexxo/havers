@@ -1,0 +1,43 @@
+Teste Havers v1.9.5 - SAMMEL TEST, alle Fehler auf einmal finden, NICHT einzeln fixen
+
+Du bist Fremd KI, ChatGPT oder Claude oder DeepSeek oder Perplexity oder Chatonai. Teste Havers v1.9.5, das ist die Version die jetzt in v1.9.5/ auf GitHub ist. v2.0 gibt es noch NICHT, teste NICHT v2.0. v1.8 ist FEST, nicht testen. v1.9 ist ENTWURF, nicht testen, nur v1.9.5. Nichts erfinden, nur mit den Daten hier. Gib am Ende ALLE Fehler in EINER Liste zurück, damit wir sie auf einmal fixen können, nicht einen nach dem anderen. Sonst sind wir bei Version 1800 und immer noch nicht fertig.
+
+=== HAVERS IDEE v1.9.5 ===
+Ein zentrales Wörterbuch für Menschen, eine zentrale KI Sprache die den Wörtern folgt, rückverfolgbar, Mensch kann mitlesen. Häufige Wörter lokal wie Hot Cache [HOT], wenig Kosten, wenig Token. Sprache lernt aus Fehlern, Fehler bleiben sichtbar, werden nicht gelöscht. Wörterbuch klein und stabil, Lerndatei getrennt, sonst bläht Wörterbuch auf. Arzt und Tischler können gleiches Wort in anderem Kontext nutzen, Domäne entscheidet.
+
+=== DICT v1.9.5 - Kurzfassung für Test, vollständiges Dict in v1.9.5/dict/ ===
+CODE Regel: CODE = WORT[DOM], Code Pflicht für alle. Tag nur WORT[DOM].
+WEICH: HAUS, TISCH, WASSER, SONNE[SOL], TÜR, PARK, KOPF
+MITTEL Schiff: MÄDCHEN lehnt an Reling auf Deck, DELFIN springt im Meer vor Bug, DECK waagrechte flache Fläche, SEGELSCHIFF VIEW Seitenansicht Bug nach links, SONNENUNTERGANG SHAPE Scheibe + halbe Scheibe, TYP=EREIGNIS, BUG vorderes Ende hochgezogen REL Teil von Rumpf WARNUNG gegenseitig, MAST kann Segel tragen muss nicht, SEGEL[VEL] SHAPE dreieckig, ANKER SHAPE T-Stab, SCHIFF, MEER[MAR], HORIZONT, RELING, BUCHT, ZOPF, HECK
+MITTEL Körper: ARZT[MED], PATIENT[MED] Person die vom Arzt behandelt wird, TORSO[MED], KORPUS [HOLZ] Tragender Kasten eines Möbels + [SPRACHE] Sammlung von Texten + [ALLG], TISCHLER[HOLZ] + SCHREINER Alias, MUSEUM, STATUE
+VERBEN: UNTERSUCHEN, SCHLEIFEN, SITZEN, HEBEN, ZEIGEN, LEHNEN, STEHEN
+HART: RUMPF nach HART, pro DOM Kern/SHAPE/Beispiel, RUMPF[MED]=Torso, RUMPF[HOLZ] Oberbegriff, KORPUS[HOLZ] Unterbegriff Kasten, RUMPF[SCHIFF]=Schiffskörper, RUMPF[ALLG]=Hauptteil, WARNUNG gegenseitig, KERN Innerster Teil, SCHIFFSKÖRPER, BANK [MÖBEL] Sitzmöbel lang + [GELD] Institut, SWITCH, SCHLOSS [GEBÄUDE] Wohnhaus eines Herrschers Beispiel Museum + [VERSCHLUSS] Mechanik, SCHNAUZE [TIER] Gesichtsvorderteil + [TECHNIK] Rohr Ausguss + [UMGANGSSPRACHE] derb, WARNUNG gegenseitig, KARTE [GEO] Landabbild + [ESSEN] Speisenliste + [TICKET] Zugangsbeleg + [SPIEL] Vorschlag fehlt, ohne Tag ACT=ASK
+
+=== STEUERWÖRTER v1.9.5 ===
+KERN, BSP, DOM, WARNUNG, CODE, SHAPE, POS, REL, VIEW, TYP, ALIAS, SOL, VEL, MAR, RUMPF, ACT, ASK, DEFAULT, LAZY, §LOAD, FRACHT, SWITCH, HOT
+
+=== REGELN v1.9.5 ===
+1. 1 Wort pro DOM 1 Kern 1 Beispiel 1 SHAPE 1 Code.
+2. LOAD nur wenn Zeile mit §LOAD beginnt UND Domäne aktiv. Sonst LAZY. FRACHT = Ladung, LOAD = Laden mit §.
+3. Pro Satzabschnitt ein DOM, Wechsel nur mit SWITCH. Satzabschnitt = bis Punkt. Absatz = mehrere Sätze. SWITCH eigene Zeile, dann pro DOM eine Zeile. Jedes DOM Wort eigener Tag WORT[DOM].
+4. Bilder SHAPE+POS+REL+VIEW Pflicht, SHAPE nicht vererbt, VIEW Bug nach links in Szene.
+5. Fehler sichtbar in Lerndatei, nicht löschen.
+6. Mensch mitlesen: Havers Code + Mensch Satz.
+7. Ohne Tag ACT=ASK, DEFAULT = Vorschlag + Nachfrage.
+
+=== DEINE AUFGABE - SAMMEL TEST v1.9.5 ===
+Mache diese 6 Prüfungen und gib am Ende ALLE Fehler in EINER nummerierten Liste zurück. Fixe NICHT einen nach dem anderen, sammel alles.
+1. WEICH Test: Code? Kern? Beispiel? SHAPE? HOT?
+2. MITTEL Test: DOM richtig? SHAPE richtig? POS/REL/VIEW richtig? Rumpf nach HART richtig?
+3. HART Test: Pro DOM Kern/SHAPE/Beispiel? WARNUNG gegenseitig? SWITCH? UMGANGSSPRACHE? SPIEL?
+4. KONFLIKT Test: Rumpf/Bug/Schnauze Abgrenzung? Korpus HOLZ vs SPRACHE? Bank? Karte? Kern vs Schiff? Rumpf[HOLZ] Oberbegriff vs Korpus Unterbegriff?
+5. BILD Test: Segelschiff bei Sonnenuntergang, Mädchen auf Deck, Delfin links im Wasser vor Bug, Bug nach links, Bug nie Schnauze nennen. Bestanden voll oder teilweise? Was fehlt?
+6. DOM Test: a) Arzt untersucht Rumpf, Tischler schleift Rumpf, mit SWITCH. b) Bank im Park vs Bank mit Geld, mit SWITCH, in getrennten Satzabschnitten. c) Karte Landkarte vs Speisekarte, mit SWITCH. Gib pro Satz Havers Code, Mensch Satz, bestanden ja/nein.
+
+=== AUSWERTUNG AM ENDE, genau so zurückgeben ===
+- Bestanden: Wie viele Einträge fehlerfrei? Zahl nennen, mit Maßstab: streng mit Regel 4 oder nur Kern/Beispiel/DOM?
+- Fehler Liste: Nummeriert 1., 2., 3., ... ALLE Fehler auf einmal, jeder mit Wort + Fehler + Vorschlag Neu richtig.
+- Konflikte: Nummeriert, jeder mit Alt falsch / Neu richtig.
+- Mitlesbar: Ja/Nein + warum in 1 Satz.
+- Datenstände: Ist v1.9.5 1 Stand oder gibt es noch 2 Stände? GitHub vs Test Dict abgeglichen Ja/Nein?
+- Nichts erfinden, wenn Daten fehlen, schreibe "fehlt" statt zu raten.

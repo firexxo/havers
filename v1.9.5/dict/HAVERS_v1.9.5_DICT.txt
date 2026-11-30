@@ -1,0 +1,76 @@
+HAVERS v1.9.5 DICT - SammelFix aus 6 Tests, 1 Stand
+CODE Regel: CODE = WORT[DOM], z.B. HAUS, RUMPF[MED]. Code Pflicht für alle. Tag nur WORT[DOM].
+
+WEICH - 1 DOM, [HOT] = Hot Cache:
+HAUS[ HOT ]: Gebäude, das Menschen zum Wohnen und Schutz dient. | Bsp: Wir wohnen in einem Haus. | SHAPE: Haus mit Dach und Wänden, nur wenn Bild
+TISCH[ HOT ]: Möbel mit flacher Platte | Bsp: Das Buch liegt auf dem Tisch. | SHAPE: flache Platte mit Beinen
+WASSER[ HOT ]: Klare Flüssigkeit zum Trinken | Bsp: Ich trinke Wasser. | SHAPE: flache Oberfläche bewegt sich in Wellen | Wasser = Stoff, Meer = Ort
+SONNE[SOL][ HOT ]: Stern, der Licht und Wärme abgibt. | Bsp: Die Sonne geht über dem Meer unter. | SHAPE: Kreis Scheibe | SHAPE Variante Sonnenuntergang: halbe Scheibe am Horizont | TYP=OBJEKT
+TÜR: Bewegliche Platte schließt Öffnung | Bsp: Die Tür ist offen.
+PARK: Öffentlicher Garten mit Bäumen und Wegen | Bsp: Wir sitzen auf der Bank im Park.
+KOPF: Oberster Körperteil Denken Gesicht | Bsp: Sie dreht den Kopf zum Delfin.
+
+MITTEL Schiff - 1 DOM + SHAPE/POS/REL/VIEW, VIEW = Seitenansicht Bug nach LINKS:
+MÄDCHEN: Junges weibliches Kind | Bsp: Das Mädchen lehnt an der Reling auf dem Deck. | SHAPE: junger Mensch Kopf rund Haare Zopf | POS: Mädchen@Deck | REL: Mädchen lehnt an Reling | Kern allgemein, Szene nur in POS/REL, nicht in Kern
+DELFIN: Meeressäuger mit Flossen und stromlinienförmigem Körper | Bsp: Der Delfin springt im Meer vor dem Bug. | SHAPE: grau stromlinienförmig Rückenflosse Schnauze[TIER] | POS: Delfin links im Wasser vor Bug, im Meer | REL: Delfin vor Bug | Risiko: Schnauze[TIER] neben Bug nicht verwechseln, Bug ist Schiff, Schnauze ist Tier
+DECK: Obere begehbare Fläche auf Schiff | Bsp: Auf dem Deck sehen wir den Delfin. | SHAPE: waagrechte flache Fläche [SCHIFF] | POS: oben auf Schiff | Begrenzung: Reling rundum
+SEGELSCHIFF: Schiff mit Mast und Segel | Bsp: Das Segelschiff fährt durch das Meer. | SHAPE: Rumpf[SCHIFF] lang gebogen Mast vertikal Segel Fläche | VIEW: Seitenansicht Bug nach links | Teile: Rumpf + Mast + Segel je eigene SHAPE
+SONNENUNTERGANG: Sonne sinkt unter Horizont | Bsp: Wir sehen den Sonnenuntergang über dem Meer. | SHAPE: Scheibe tief am Horizont Farbe orange rot, Variante halbe Scheibe | POS: hinter Schiff am Horizont | TYP=EREIGNIS | Verweis: Sonne[SOL]
+BUG: Vorderer Abschluss des Rumpfes, Form je nach Schiff spitz oder rund | Bsp: Der Delfin springt vor dem Bug. | SHAPE: vorderes Ende hochgezogen | POS: vorn links | REL: Bug ist Teil von Rumpf | WARNUNG gegenseitig: Bug nie Schnauze nennen, Schnauze nie Bug nennen, Rumpf nie Bug nennen | Weitere Bedeutung [SOFTWARE] = fehlt / ungeprüft, nicht erfinden
+MAST: Senkrechte Stange auf Schiff, kann Segel tragen muss nicht | Bsp: Der Mast steht auf dem Deck. | SHAPE: senkrecht lang dünn | POS: Mitte Deck
+SEGEL[VEL]: Fläche aus Tuch am Mast befestigt fängt Wind treibt Schiff | Bsp: Das Segel fängt Wind und treibt das Schiff. | SHAPE: dreieckig oder rechteckig hellbeige | POS: am Mast
+ANKER: Hält Schiff am Grund fest | Bsp: Wir werfen den Anker in der Bucht. | SHAPE: T-Stab mit zwei Flügeln unten Metall | Hinweis: Nicht in Szene, nur im Wörterbuch
+SCHIFF: Großes Wasserfahrzeug für Transport | Bsp: Das Schiff fährt über das Meer. | SHAPE: Rumpf + Mast + Segel
+MEER[MAR]: Großes Salzwasser Gebiet | Bsp: Der Delfin springt im Meer. | POS: um Schiff herum
+HORIZONT: Linie wo Himmel und Meer sich treffen | Bsp: Die Sonne sinkt am Horizont. | SHAPE: waagerechte Linie
+RELING: Geländer an Bordkante Absturzsicherung | Bsp: Sie lehnt an der Reling. | SHAPE: Geländer aus Holz Metall
+BUCHT: Geschützte Meeresbucht zum Ankern | Bsp: Wir werfen den Anker in der Bucht.
+ZOPF: Geflochtene Haare | Bsp: Das Mädchen trägt einen Zopf. | SHAPE: geflochten lang
+HECK: Hinterer Abschluss des Rumpfes | Bsp: Das Heck liegt hinter dem Deck. | SHAPE: hinteres Ende | REL: Heck ist Teil von Rumpf | Neu aus Perplexity, vorher fehlte Heck
+
+MITTEL Körper Handwerk:
+ARZT[MED]: Behandelt Kranke verschreibt Medizin | Bsp: Der Arzt hilft mir wenn ich krank bin. | REL: Arzt behandelt Patient
+PATIENT[MED]: Person die vom Arzt behandelt wird | Bsp: Der Patient wartet auf den Arzt. | REL: Patient wird von Arzt behandelt
+TORSO[MED]: Körperabschnitt ohne Kopf und Gliedmaßen | Bsp MED: Der Arzt untersucht den Torso des Patienten. | Verweis: TORSO[MED] -> siehe RUMPF[MED], Fachwort vs Alltagswort, kein Zirkelschluss
+KORPUS: Tragender Hauptteil eines Ganzen | DOMs: [HOLZ] Tragender Kasten eines Möbels z.B. eines Schranks, [SPRACHE] Sammlung von Texten zur Auswertung, [ALLG] Tragender Hauptteil | Bsp HOLZ: Der Tischler schleift den Korpus. | Bsp SPRACHE: Der Korpus zeigt wie Wort benutzt wird. | Kern nicht mehr zirkulär
+TISCHLER[HOLZ]: Holz Möbel Handwerk Beruf | Bsp: Der Tischler baut einen Tisch aus Holz. | Alias: SCHREINER = Alias zu TISCHLER, gleicher Kern, nur Region Wort, ein Eintrag + Alias, nicht 2 Kerne
+MUSEUM: Gebäude zeigt Kunst und Geschichte | Bsp: Der Torso steht im Museum. | Neu, vorher benutzt aber kein Eintrag, Kunst DOM, nicht MED
+STATUE: Figur aus Stein oder Metall, steht im Museum | Bsp: Die Statue steht im Museum. | Neu, vorher benutzt aber kein Eintrag
+
+VERBEN - für DOM Test, vorher fehlten alle:
+UNTERSUCHEN: Genau prüfen ansehen | Bsp: Der Arzt untersucht den Torso.
+SCHLEIFEN: Oberfläche glatt machen | Bsp: Der Tischler schleift den Korpus.
+SITZEN: Auf Sitzfläche sein | Bsp: Wir sitzen auf der Bank im Park.
+HEBEN: Nach oben bewegen | Bsp: Ich hebe Geld bei der Bank ab.
+ZEIGEN: Sichtbar machen | Bsp: Die Karte zeigt den Weg.
+LEHNEN: Sich an etwas stützen | Bsp: Das Mädchen lehnt an der Reling.
+STEHEN: Aufrecht auf Beinen sein | Bsp: Das Mädchen steht auf dem Deck. In Bild: lehnt, nicht steht.
+
+HART - 2+ DOMs, pro DOM Kern/SHAPE/Beispiel + WARNUNG + SWITCH:
+RUMPF - HART, nicht mehr MITTEL, Code RUMPF aus GitHub:
+ RUMPF[MED] = Torso | Kern: Körperabschnitt ohne Kopf und Gliedmaßen | SHAPE: Oberkörper ohne Kopf Arme Beine | Bsp: Der Arzt untersucht den Torso des Patienten.
+ RUMPF[HOLZ] Oberbegriff = Tragender Hauptteil aus Holz allgemein, kann Korpus Rahmen Gestell sein | SHAPE: Kasten oder Gestell aus Holz | Bsp allgemein: Der Tischler schleift den Rumpf[HOLZ].
+ RUMPF[SCHIFF] = Schiffskörper | Kern: Unterer Schiffskörper trägt Schiff | SHAPE: lang gebogen vorn spitz unten, nur langer Körper, Bug vorn Heck hinten | Bsp: Der Rumpf[SCHIFF] liegt im Wasser. | Nicht: Der Rumpf trägt das Schiff, Rumpf ist Teil des Schiffs.
+ RUMPF[ALLG] = Hauptteil | Kern: Hauptteil eines Ganzen | SHAPE: größter Teil | Bsp: Der Rumpf ist der Hauptteil.
+ WARNUNG gegenseitig: Rumpf, Bug, Schnauze nie tauschen. Ohne DOM ACT=ASK.
+ Abgrenzung: RUMPF[HOLZ] Oberbegriff, KORPUS[HOLZ] Unterbegriff konkret Kasten. Wenn Kasten gemeint, KORPUS benutzen, sonst RUMPF[HOLZ].
+KERN: Innerster Teil Mitte eines Ganzen | Bsp: Der Kern des Apfels ist hart. | SHAPE: kleiner harter Punkt in Mitte | TYP=OBJEKT | Abgrenzung: KERN ist nicht SCHIFF
+SCHIFFSKÖRPER: Unterer Teil eines Schiffs, = RUMPF[SCHIFF] | Bsp: Der Schiffskörper liegt im Wasser. | Neu, vorher benutzt aber kein Eintrag
+BANK:
+ BANK[MÖBEL] Kern: Sitzmöbel lang für mehrere Personen | SHAPE: lang Bank mit Lehne | Bsp: Wir sitzen auf der Bank im Park.
+ BANK[GELD] Kern: Institut für Geld Konten Kredite | SHAPE: Gebäude mit Schalter | Bsp: Ich hebe Geld bei der Bank ab.
+ SWITCH bei Wechsel im Satz. Ohne Tag ACT=ASK oder DEFAULT festlegen, nicht still.
+SCHLOSS:
+ SCHLOSS[GEBÄUDE] Kern: Großes befestigtes Wohnhaus eines Herrschers | SHAPE: großes Gebäude mit Türmen | Bsp: Das Schloss auf dem Hügel ist ein Museum. | Nicht: ist offen, missverständlich
+ SCHLOSS[VERSCHLUSS] Kern: Mechanik zum Schließen einer Tür | SHAPE: kleiner Metall Mechanismus | Bsp: Das Schloss an der Tür ist zu.
+SCHNAUZE:
+ SCHNAUZE[TIER] Kern: Maul Nase Tier | SHAPE: Gesichtsvorderteil vorn verlängert | Bsp: Der Hund stupst mit der Schnauze.
+ SCHNAUZE[TECHNIK] Kern: Ausguss Tülle | SHAPE: Rohr Ausguss | Bsp: Die Schnauze der Kanne tropft.
+ SCHNAUZE[UMGANGSSPRACHE] Kern: Derbe Bezeichnung für Mund / Gesicht eines Menschen | Bsp: Halte die Schnauze, derb, nur in Warnung, nicht neutral verwenden.
+ WARNUNG gegenseitig: Bug und Schnauze nie tauschen. Gegen Mensch immer derb beleidigend nie neutral. TIER neutral, TECHNIK neutral.
+KARTE:
+ KARTE[GEO] Kern: Landabbild | SHAPE: flaches Blatt mit Linien | Bsp: Die Karte zeigt den Weg.
+ KARTE[ESSEN] Kern: Speisenliste | SHAPE: flaches Blatt mit Gerichten | Bsp: Die Speisekarte zeigt die Gerichte.
+ KARTE[TICKET] Kern: Zugangsbeleg | SHAPE: kleines Blatt mit Code | Bsp: Zwei Karten fürs Kino.
+ KARTE[SPIEL] Kern: Spielblatt, Vorschlag, derzeit fehlt / ungeprüft, nicht erfinden, braucht Prüfung
+ Ohne Tag ACT=ASK, nicht still GEO.
