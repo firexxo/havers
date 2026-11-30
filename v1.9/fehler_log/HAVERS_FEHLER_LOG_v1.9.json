@@ -1,0 +1,13 @@
+{
+  "FEHLER_LOG_SEPARAT": "Eigene Prüfdatei, nicht in Lerndatei, damit Mensch Fehlerprotokoll nicht wie Vokabel liest.",
+  "Schnauze": "Regel: Bug = Bug des Schiffs, Schnauze = nur Tier. In Lerndatei als Beleg, in FEHLER_LOG als Regel. Kein Doppel Eintrag, Funktion getrennt.",
+  "Fremd_Test_2026_11_30": "4/5 klar, Test 5 teilweise wegen fehlender SHAPE. Alle 6 Konflikte in v1.9 final gefixt.",
+  "Konflikte_v1.9_final": [
+    "Doppel Code SOL/Sonne geklärt: SOL Code, Sonne Deutsch Gloss, ein Wörterbuch",
+    "ALLTAG fehlte in Lerndatei, ergänzt",
+    "SHAPE fehlte für Deck, Sonnenuntergang, Segelschiff, ergänzt, MATERIAL Holz getrennt von SHAPE",
+    "LOAD doppelt: Steuerung §LOAD am Zeilenanfang, Inhalt FRACHT, nie LOAD für Ladung",
+    "Hart Test 3 und 4 Widerspruch: Mädchen immer auf Deck, Delfin links im Wasser vor Bug, nie auf Deck",
+    "FEHLER_LOG aus Lerndatei raus, eigene Prüfdatei"
+  ]
+}

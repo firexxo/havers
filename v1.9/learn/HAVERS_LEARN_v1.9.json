@@ -1,0 +1,21 @@
+{
+  "MED": {
+    "Rumpf": "Torso, Brust, Bauch. Schmerzen im Rumpf = Brust oder Bauch, nie Holz oder Schiff."
+  },
+  "HOLZ": {
+    "Rumpf": "Tragender Korpus aus Holz, Schiffsrumpf aus verleimten Planken ohne Mast und Aufbau."
+  },
+  "SCHIFF": {
+    "Rumpf": "Hull, gebogen, Bug spitz. Bug = Bug des Schiffs, nie Schnauze nennen. Schnauze = nur Tier, hier Delfin Schnauze, nicht Bug."
+  },
+  "ALLTAG": {
+    "Rumpf": "Alltag: Hauptteil, Körper eines Ganzen. Wenn kein DOM Tag da ist, ACT=ASK, nicht raten. NEU, fehlte in v1.8, Konflikt Fix."
+  },
+  "SCHIFF_BILD": {
+    "Mädchen": "SHAPE stehend Profil, POS Mädchen@Deck, REL Mädchen-auf->Deck, Mädchen-blickt->Delfin. Mädchen steht immer auf Deck wenn Deck genannt ist, nie links-vorn allein.",
+    "Delfin": "SHAPE Bogen springt kurzes Rostrum, POS Delfin@links im Wasser vor Bug, links vom Schiff, nie auf Deck. REL Delfin-neben->Schiff.",
+    "Segelschiff": "SHAPE langer Rumpf diagonal, Mast vertikal, Segel Fläche, MATERIAL Holz. POS Schiff@mitte. Bug = Bug, Schnauze = nur Delfin, getrennt beschriften.",
+    "Deck": "SHAPE flach horizontal, POS oben auf Schiff.",
+    "Sonnenuntergang": "SHAPE Scheibe, POS tief am Horizont, hinter Delfin."
+  }
+}

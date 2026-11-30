@@ -1,8 +1,10 @@
 {
-  "SCHIFF": {
-    "Rumpf": "Hull, gebogen, Bug spitz, Fehler Schnauze bleibt sichtbar, korrigiert mit SHAPE:HULL=gebogen, BOW=spitz"
-  },
+  "version": "v1.8 FEST",
   "MED": {
     "Rumpf": "Torso, Brust, Bauch"
-  }
+  },
+  "SCHIFF": {
+    "Rumpf": "Hull, gebogen, Bug spitz, Fehler Schnauze sichtbar, korrigiert mit SHAPE:HULL=gebogen, BOW=spitz"
+  },
+  "hinweis": "HOLZ fehlte in v1.8, ALLTAG fehlte in v1.8, Fehler in v1.9 gefixt. v1.8 wird nicht verändert."
 }

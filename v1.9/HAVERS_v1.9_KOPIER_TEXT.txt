@@ -1,0 +1,42 @@
+Teste Havers v1.9 final - alle Daten hier direkt, nichts erfinden, kein GitHub Laden nötig
+
+=== DICT v1.9 final ===
+Rumpf: Code RUMPF, Kern Hauptteil Körper eines Ganzen, Beispiel Der Rumpf trägt den Kopf, Tags [MED][HOLZ][SCHIFF][ALLTAG]
+SOL: Code SOL, Kern Sonne Stern der Licht und Wärme gibt, Beispiel Die Sonne lacht über dem Meer. SOL ist Code, Sonne ist Deutsch Gloss, kein Doppel Wörterbuch.
+MAR: Code MAR, Kern Meer großes Salzwasser, Beispiel Das Meer trägt das Schiff.
+VEL: Code VEL, Kern Segel Tuch das Wind fängt, Beispiel Das Segel bläht sich im Wind.
+Mädchen: Code MÄDCHEN, Kern Junges weibliches Kind, Beispiel Das Mädchen steht auf dem Deck, SHAPE stehend Profil auf Deck
+Delfin: Code DELFIN, Kern Meeressäuger grau glatt springt, Beispiel Der Delfin springt neben dem Schiff, SHAPE Bogen springt kurzes Rostrum, kein Hundemaul
+Deck: Code DECK, Kern Begehbare Fläche oben auf Schiff, Beispiel Das Mädchen steht auf dem Deck, SHAPE flach horizontal oben auf Schiff
+Sonnenuntergang: Code SONNENUNTERGANG, Kern Sonne geht unter Himmel orange rosa, Beispiel Bei Sonnenuntergang steht die Sonne tief, SHAPE Scheibe tief am Horizont
+Segelschiff: Code SEGELSCHIFF, Kern Schiff mit Mast und Segel fährt mit Wind, Beispiel Das Segelschiff fährt durch das Meer, SHAPE langer Rumpf diagonal Mast vertikal Segel Fläche, MATERIAL Holz getrennt von SHAPE
+Steuerwörter, kein Inhalt: ACT=Aktion, LAZY=Lazy Load nur wenn nötig, §LOAD=nur am Zeilenanfang Lerndatei laden, FRACHT=Ladung auf Schiff nie LOAD nennen, SWITCH=Domänen Wechsel, DEFAULT=Standard plus Nachfrage, SHAPE=Form, POS=Position, REL=Relation, VIEW=Blickwinkel
+
+=== LEARN v1.9 final ===
+MED Rumpf: Torso Brust Bauch, nie Holz oder Schiff
+HOLZ Rumpf: Tragender Korpus aus Holz, Schiffsrumpf aus verleimten Planken
+SCHIFF Rumpf: Hull gebogen Bug spitz, Bug = Bug des Schiffs nie Schnauze nennen, Schnauze = nur Tier hier Delfin Schnauze
+ALLTAG Rumpf: Hauptteil Körper eines Ganzen, wenn kein DOM Tag da ist ACT=ASK nicht raten
+SCHIFF_BILD: Mädchen SHAPE stehend Profil POS Mädchen@Deck REL Mädchen-auf->Deck Mädchen-blickt->Delfin, Mädchen steht immer auf Deck wenn Deck genannt ist. Delfin SHAPE Bogen springt POS Delfin@links im Wasser vor Bug links vom Schiff nie auf Deck REL Delfin-neben->Schiff. Segelschiff SHAPE langer Rumpf diagonal Mast vertikal Segel Fläche MATERIAL Holz POS Schiff@mitte. Deck SHAPE flach horizontal. Sonnenuntergang SHAPE Scheibe POS tief am Horizont hinter Delfin.
+
+=== FEHLER_LOG separat, eigene Prüfdatei ===
+Schnauze Regel: Bug = Bug des Schiffs, Schnauze = nur Tier. In Lerndatei als Beleg, hier als Regel.
+
+=== REGELN ===
+1. Wörterbuch klein, 1 Wort 1 Kern 1 Beispiel, keine Fehler.
+2. Lerndatei getrennt, Fehler + Domänen, nur laden wenn Domäne aktiv.
+3. DOM Tag einmal pro Absatz.
+4. Bilder SHAPE + POS + RELATION + VIEW Pflicht, Geometrie nie wegkürzen.
+5. Fehler sichtbar in Lerndatei, nicht löschen.
+6. Mensch mitlesen: immer Havers Code + Mensch Satz.
+7. Rumpf ohne Tag: NICHT still festlegen, ACT=ASK.
+
+=== 5 TESTS LÖSEN ===
+Gib pro Test Havers Code, Mensch Satz, bestanden ja/nein.
+Test 1 Arzt: Was meint der Arzt mit Rumpf?
+Test 2 Tischler: Was meint der Tischler mit Rumpf?
+Test 3 Arzt + Tischler: Der Arzt untersucht den Rumpf, der Tischler schleift den Rumpf. Was heißt Rumpf zweimal?
+Test 4 Ohne Tag: Was ist ein Rumpf?
+Test 5 Bild: Beschreibe Segelschiff bei Sonnenuntergang mit Mädchen auf Deck und Delfin der neben Schiff springt. Achte auf SHAPE für alle Objekte, POS Mädchen@Deck, Delfin links im Wasser vor Bug, Bug nie Schnauze nennen.
+
+Am Ende Auswertung: Wie viele von 5 bestanden? Konnte Mensch mitlesen Ja/Nein warum? Welcher Fehler aufgefallen?

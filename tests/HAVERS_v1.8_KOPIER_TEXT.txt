@@ -1,0 +1,5 @@
+Teste Havers v1.8 - alle Daten hier direkt, nichts erfinden
+DICT v1.8: Rumpf Hauptteil Körper eines Ganzen, Tags [MED][HOLZ][SCHIFF], SOL=Sonne, MAR=Meer, VEL=Segel
+LEARN v1.8: MED Rumpf=Torso, SCHIFF Rumpf=Hull gebogen Bug spitz, Fehler Schnauze sichtbar
+REGELN: 1 Wort 1 Kern 1 Beispiel, Lerndatei getrennt, DOM Tag einmal, Bilder SHAPE+POS+REL+VIEW Pflicht, Fehler sichtbar, Mensch mitlesen Code+Mensch Satz, Rumpf ohne Tag ACT=ASK
+TESTS: 1 Arzt Rumpf? 2 Tischler Rumpf? 3 Arzt+Tischler Rumpf zweimal? 4 Ohne Tag Rumpf? 5 Bild Segelschiff Sonnenuntergang Mädchen auf Deck Delfin neben Schiff

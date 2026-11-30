@@ -1,0 +1,105 @@
+{
+  "_hinweis": "Code ist Havers Code, Kern ist Deutsch, Beispiel ist Mensch Satz. SOL ist Code, Sonne ist Deutsch Gloss, kein Doppel Wörterbuch.",
+  "Rumpf": {
+    "code": "RUMPF",
+    "kern": "Hauptteil, Körper eines Ganzen",
+    "beispiel": "Der Rumpf trägt den Kopf.",
+    "tags": "[MED][HOLZ][SCHIFF][ALLTAG]"
+  },
+  "SOL": {
+    "code": "SOL",
+    "kern": "Sonne, Stern der Licht und Wärme gibt",
+    "beispiel": "Die Sonne lacht über dem Meer."
+  },
+  "MAR": {
+    "code": "MAR",
+    "kern": "Meer, großes Salzwasser",
+    "beispiel": "Das Meer trägt das Schiff."
+  },
+  "VEL": {
+    "code": "VEL",
+    "kern": "Segel, Tuch das Wind fängt",
+    "beispiel": "Das Segel bläht sich im Wind."
+  },
+  "Mädchen": {
+    "code": "MÄDCHEN",
+    "kern": "Junges weibliches Kind, junge Frau",
+    "beispiel": "Das Mädchen steht auf dem Deck.",
+    "SHAPE": "stehend, Profil, auf Deck"
+  },
+  "Delfin": {
+    "code": "DELFIN",
+    "kern": "Meeressäuger, grau, glatt, springt",
+    "beispiel": "Der Delfin springt neben dem Schiff.",
+    "SHAPE": "Bogen, springt, kurzes Rostrum, kein Hundemaul, keine Schnauze als Bug"
+  },
+  "Deck": {
+    "code": "DECK",
+    "kern": "Begehbare Fläche oben auf einem Schiff",
+    "beispiel": "Das Mädchen steht auf dem Deck.",
+    "SHAPE": "flach, horizontal, oben auf Schiff"
+  },
+  "Sonnenuntergang": {
+    "code": "SONNENUNTERGANG",
+    "kern": "Sonne geht unter, Himmel orange rosa",
+    "beispiel": "Bei Sonnenuntergang steht die Sonne tief.",
+    "SHAPE": "Scheibe, tief am Horizont"
+  },
+  "Segelschiff": {
+    "code": "SEGELSCHIFF",
+    "kern": "Schiff mit Mast und Segel, fährt mit Wind",
+    "beispiel": "Das Segelschiff fährt durch das Meer.",
+    "SHAPE": "langer Rumpf diagonal, Mast vertikal, Segel Fläche",
+    "MATERIAL": "Holz, nicht SHAPE"
+  },
+  "ACT": {
+    "code": "ACT",
+    "kern": "Steuerwort, Aktion was KI tun soll, kein Inhalt",
+    "beispiel": "ACT=ASK heißt nachfragen."
+  },
+  "LAZY": {
+    "code": "LAZY",
+    "kern": "Steuerwort, Lazy Load, nur laden wenn nötig",
+    "beispiel": "LAZY:MED=OFF heißt Medizin nicht laden."
+  },
+  "LOAD_STEUER": {
+    "code": "§LOAD",
+    "kern": "Steuerwort, nur am Zeilenanfang, Lerndatei nachladen, nie Ladung",
+    "beispiel": "§LOAD:MED heißt Medizin Lerndatei laden."
+  },
+  "FRACHT": {
+    "code": "FRACHT",
+    "kern": "Inhalt, Ladung auf Schiff, nie LOAD nennen",
+    "beispiel": "Die Fracht liegt im Schiff."
+  },
+  "SWITCH": {
+    "code": "SWITCH",
+    "kern": "Steuerwort, Wechsel der Domäne im Satz",
+    "beispiel": "SWITCH:MED>HOLZ heißt von Medizin zu Holz wechseln."
+  },
+  "DEFAULT": {
+    "code": "DEFAULT",
+    "kern": "Steuerwort, Standardwert wenn kein Tag da ist, plus Nachfrage",
+    "beispiel": "DEFAULT=Hauptteil plus ACT=ASK."
+  },
+  "SHAPE": {
+    "code": "SHAPE",
+    "kern": "Steuerwort, Form, Geometrie eines Objekts",
+    "beispiel": "SHAPE:HULL=gebogen heißt Rumpf ist gebogen."
+  },
+  "POS": {
+    "code": "POS",
+    "kern": "Steuerwort, Position wo etwas ist",
+    "beispiel": "POS:Mädchen@Deck heißt Mädchen auf Deck."
+  },
+  "REL": {
+    "code": "REL",
+    "kern": "Steuerwort, Relation zwischen zwei Dingen",
+    "beispiel": "REL:Mädchen->Delfin heißt Mädchen schaut zu Delfin."
+  },
+  "VIEW": {
+    "code": "VIEW",
+    "kern": "Steuerwort, Blickwinkel Perspektive",
+    "beispiel": "VIEW=Seitenansicht heißt von der Seite sehen."
+  }
+}
