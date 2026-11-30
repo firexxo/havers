@@ -1,0 +1,8 @@
+{
+  "SCHIFF": {
+    "Rumpf": "Hull, gebogen, Bug spitz, Fehler Schnauze bleibt sichtbar, korrigiert mit SHAPE:HULL=gebogen, BOW=spitz"
+  },
+  "MED": {
+    "Rumpf": "Torso, Brust, Bauch"
+  }
+}

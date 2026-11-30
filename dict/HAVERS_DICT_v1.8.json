@@ -1,0 +1,14 @@
+{
+  "Rumpf": {
+    "kern": "Hauptteil, Körper eines Ganzen",
+    "beispiel": "Der Rumpf trägt den Kopf.",
+    "domains": [
+      "[MED] Torso",
+      "[HOLZ] Korpus",
+      "[SCHIFF] Schiffskörper"
+    ]
+  },
+  "SOL": "Sonne",
+  "MAR": "Meer",
+  "VEL": "Segel"
+}
