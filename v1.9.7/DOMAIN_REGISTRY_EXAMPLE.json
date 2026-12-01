@@ -1,0 +1,59 @@
+{
+  "version": "v1.9.7-domains-beispiel",
+  "hinweis": "Domänen Begriffe gehören in Domänen Registries, nicht ins Kern Wörterbuch. Nur mehrdeutige Wörter und Fachbegriffe, sonst Verweis auf Wikidata, SNOMED, schema.org.",
+  "domains": {
+    "med": {
+      "rumpf": {
+        "bedeutung": "Körperstamm, Mensch",
+        "id": "rumpf[med]",
+        "verweis": "FEHLT, Wikidata ID eintragen bei echtem Einsatz"
+      },
+      "bank": {
+        "bedeutung": "FEHLT in med, nicht verwenden, ACT=ASK",
+        "id": "FEHLT"
+      }
+    },
+    "holz": {
+      "rumpf": {
+        "bedeutung": "Stamm, Holz, Tischler",
+        "id": "rumpf[holz]"
+      },
+      "bank": {
+        "bedeutung": "Möbel, Sitzbank",
+        "id": "bank[holz]"
+      }
+    },
+    "geld": {
+      "bank": {
+        "bedeutung": "Geldinstitut",
+        "id": "bank[geld]"
+      }
+    },
+    "karte": {
+      "landkarte": {
+        "id": "karte[landkarte]"
+      },
+      "spielkarte": {
+        "id": "karte[spielkarte]"
+      },
+      "speisekarte": {
+        "id": "karte[speisekarte]"
+      }
+    },
+    "schiff": {
+      "bug": {
+        "bedeutung": "Vorderseite Schiff, schiff-relativ links bleibt links, Welt spiegelt",
+        "id": "schiff[bug]"
+      },
+      "mädchen": {
+        "bedeutung": "Person im Bild, Position schiff-relativ",
+        "id": "schiff[mädchen]"
+      },
+      "delfin": {
+        "bedeutung": "Tier im Bild",
+        "id": "schiff[delfin]"
+      }
+    }
+  },
+  "regel": "Wenn ein deutsches Wort zwei Tags haben könnte, muss Compiler fragen, ACT=ASK. Niemals raten."
+}
