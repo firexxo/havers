@@ -1,0 +1,22 @@
+KE_CODE,EN,DE,PT_BR,AR_EG,DOM,STATUS,NOTIZ
+DOM:SCHIFF,ship,Schiff,navio,سفينة,SCHIFF,BESTÄTIGT,Domäne Schiff
+OBJ:RUMPF,hull,Rumpf,casco,هيكل,SCHIFF,BESTÄTIGT,Beispiel Rumpf Schiff
+ACT:FIX,fix,reparieren,consertar,إصلاح,SCHIFF,BESTÄTIGT,Reparieren
+DOM:ARZT,doctor,Arzt,médico,طبيب,ARZT,BESTÄTIGT,Domäne Arzt
+OBJ:PATIENT,patient,Patient,paciente,مريض,ARZT,BESTÄTIGT,Patient
+ACT:EXAMINE,examine,untersuchen,examinar,يفحص,ARZT,BESTÄTIGT,Untersuchen
+DOM:TISCHLER,carpenter,Tischler,marceneiro,نجار,TISCHLER,BESTÄTIGT,Domäne Tischler
+OBJ:TISCH,table,Tisch,mesa,طاولة,TISCHLER,BESTÄTIGT,Tisch
+OBJ:BANK,bank,Bank,banco,بنك,AMBIG,KANDIDAT,AMBIG ohne DOM: Schiff-Bank oder Geld-Bank - NICHT raten
+OBJ:RUMPF,hull,Rumpf,casco,هيكل,AMBIG,KANDIDAT,AMBIG ohne DOM: Schiff / Körper / Flugzeug - NICHT raten
+DOM:HAUS,house,Haus,casa,بيت,HAUS,BESTÄTIGT,Domäne Haus
+DOM:FAMILIE,family,Familie,família,عائلة,FAMILIE,BESTÄTIGT,Domäne Familie
+DOM:ELEKTRIZITAET,electricity,Elektrizität,eletricidade,كهرباء,ELEKTRIZITAET,BESTÄTIGT,Domäne Elektrizität
+ACT:BUILD,build,bauen,construir,يبني,HAUS,BESTÄTIGT,Bauen
+ACT:TEST,test,testen,testar,يختبر,ALLGEMEIN,BESTÄTIGT,Testen
+OBJ:SCHIFF,ship,Schiff,navio,سفينة,SCHIFF,BESTÄTIGT,Schiff als Objekt
+OBJ:SEGELSCHIFF,sailing ship,Segelschiff,veleiro,سفينة شراعية,SCHIFF,BESTÄTIGT,Bild-Test Sonnenuntergang
+OBJ:DELFIN,dolphin,Delfin,golfinho,دلفين,SCHIFF,BESTÄTIGT,Bild-Test Delfin
+OBJ:MAEDCHEN,girl,Mädchen,menina,فتاة,SCHIFF,BESTÄTIGT,Bild-Test Mädchen auf Schiff
+OBJ:SONNENUNTERGANG,sunset,Sonnenuntergang,pôr do sol,غروب الشمس,SCHIFF,BESTÄTIGT,Bild-Test Sonnenuntergang
+OBJ:STROM,current,Strom,corrente,تيار,ELEKTRIZITAET,BESTÄTIGT,Strom - Achtung AMBIG: Strom Fluss vs Strom Elektrizität - DOM entscheidet
