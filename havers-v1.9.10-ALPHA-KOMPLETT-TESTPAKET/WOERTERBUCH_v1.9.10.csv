@@ -1,0 +1,20 @@
+KE_CODE,EN,DE,PT_BR,AR_EG,DOM,STATUS,ALTE_CODES_NICHT_MEHR_VERWENDEN,NOTIZ
+DOM:SHIP,ship,Schiff,navio,سفينة,SHIP,BESTÄTIGT,SCHIFF;DOM:SCHIFF,Domäne Schiff
+OBJ:HULL,hull,Rumpf,casco,هيكل,SHIP,BESTÄTIGT,RUMPF;OBJ:RUMPF,Rumpf Schiff
+ACT:FIX,fix,reparieren,consertar,إصلاح,SHIP,BESTÄTIGT,FIX bleibt gleich
+DOM:MEDICINE,medicine,Medizin,medicina,طب,MEDICINE,BESTÄTIGT,ARZT;MEDIZIN;MEDICAL;DOCTOR - alle nicht erlaubt als DOM
+OBJ:PATIENT,patient,Patient,paciente,مريض,MEDICINE,BESTÄTIGT,PATIENT bleibt gleich
+ACT:EXAMINE,examine,untersuchen,examinar,يفحص,MEDICINE,BESTÄTIGT,EXAMINE bleibt gleich
+DOM:CARPENTRY,carpentry,Tischlerei,marcenaria,نجارة,CARPENTRY,BESTÄTIGT,TISCHLER;TISCHLEREI;CARPENTER;HANDWERK;WOODWORK - alle nicht erlaubt
+OBJ:TABLE,table,Tisch,mesa,طاولة,CARPENTRY,BESTÄTIGT,TISCH;OBJ:TISCH
+DOM:HOUSE,house,Haus,casa,بيت,HOUSE,BESTÄTIGT,HAUS;DOM:HAUS
+DOM:FAMILY,family,Familie,família,عائلة,FAMILY,BESTÄTIGT,FAMILIE
+DOM:ELECTRICITY,electricity,Elektrizität,eletricidade,كهرباء,ELECTRICITY,BESTÄTIGT,ELEKTRIZITAET;ENERGY;ELEKTRIK - alle nicht erlaubt
+OBJ:BANK,bank,Bank,banco,بنك,AMBIG,KANDIDAT,BANK bleibt, aber nur mit DOM, sonst AMBIG
+OBJ:POWER,power,Strom,energia,طاقة,ELECTRICITY,KANDIDAT,STROM; nur mit DOM:ELECTRICITY, sonst AMBIG
+OBJ:SAILING_SHIP,sailing ship,Segelschiff,veleiro,سفينة شراعية,SHIP,BESTÄTIGT,SEGELSCHIFF
+OBJ:DOLPHIN,dolphin,Delfin,golfinho,دلفين,SHIP,BESTÄTIGT,DELFIN
+OBJ:GIRL,girl,Mädchen,menina,فتاة,SHIP,BESTÄTIGT,MAEDCHEN
+OBJ:SUNSET,sunset,Sonnenuntergang,pôr do sol,غروب الشمس,SHIP,BESTÄTIGT,SONNENUNTERGANG
+ACT:BUILD,build,bauen,construir,يبني,HOUSE,BESTÄTIGT,BUILD bleibt gleich
+ACT:TEST,test,testen,testar,يختبر,GENERAL,BESTÄTIGT,TEST bleibt gleich

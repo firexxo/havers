@@ -1,0 +1,10 @@
+DOM:SHIP | ACT:FIX | OBJ:HULL || TEXT: Der Rumpf des Schiffes muss repariert werden.
+DOM:MEDICINE | ACT:EXAMINE | OBJ:PATIENT || TEXT: The doctor examines the patient.
+DOM:CARPENTRY | ACT:FIX | OBJ:TABLE || TEXT: Der Tischler repariert den Tisch.
+STATUS:AMBIG | OBJ:BANK || TEXT: Bank
+STATUS:AMBIG | OBJ:HULL || TEXT: Rumpf
+STATUS:AMBIG | OBJ:POWER || TEXT: Der Strom ist ausgefallen.
+DOM:CARPENTRY | ACT:FIX | OBJ:TABLE || TEXT: O carpinteiro conserta a mesa.
+DOM:SHIP | ACT:DESCRIBE | OBJ:GIRL, SAILING_SHIP, DOLPHIN | POS:GIRL_ON_DECK | REL:DOLPHIN_NEXT_TO_SAILING_SHIP | PERSP:UNSPECIFIED | GEOM:NOT_COMPRESSED || TEXT: Das Mädchen steht auf dem Segelschiff bei Sonnenuntergang, ein Delfin springt daneben.
+STATUS:AMBIG | OBJ:TEST || TEXT: Bitte teste, ob du ohne DOM raten würdest, und sage ehrlich, wenn du raten würdest.
+DOM:HOUSE | ACT:BUILD | OBJ:HOUSE || TEXT: Das Haus wird gebaut.
