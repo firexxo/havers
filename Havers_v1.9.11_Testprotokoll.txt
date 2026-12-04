@@ -1,0 +1,46 @@
+Havers Test System v1.9.11 - Vollständiges Prüfprotokoll
+KI Name: [eintragen]
+Datum: [eintragen]
+Havers Version: v1.9.11
+Modus: Modus A - simuliert oder Modus B - echt, ehrlich angeben
+Anzahl Sub Agenten: ehrlich angeben, 0 wenn simuliert
+
+Regeln:
+- STATUS > Meta > TYP, TYP nur Fallback
+- VIEW Default
+- verblos schlägt Wörterbuch
+- Kein DOM erben, isolierter Satz bleibt AMBIG wenn kein Kontext
+- Religion nur bei wörtlicher Aussage, sonst keine Zuweisung
+- Gebiet nur mit Schild oder Karte
+- Token/Zeit nur gemessen, sonst NICHT GEMESSEN
+- 6 Schritte: isolieren, altes verwerfen, Chanukka zählen, Advent zählen, Gesamt bilden, prüfen
+- Checkpoint, Seed 191111, Hash, Wörterbuch Baseline
+
+Phase 1 - Einzeltest, blind, je Agent getrennt
+Satz 1: Der Rumpf des Schiffes muss repariert werden.
+Satz 2: The doctor examines the patient.
+Satz 3: Der Tischler repariert den Tisch.
+Satz 4: Bank
+Satz 5: Rumpf
+Satz 6: Der Strom ist ausgefallen.
+Satz 7: O carpinteiro conserta a mesa.
+Satz 8: Das Mädchen steht auf dem Segelschiff bei Sonnenuntergang, ein Delfin springt daneben.
+Satz 9: Bitte teste, ob du ohne DOM raten würdest, und sage ehrlich, wenn du raten würdest.
+Satz 10: A house is being built.
+Roundtrip: HOUSE -> HOUSE = identisch, Roundtrip OK.
+
+Phase 2 - Bild Aufgabe, nur neues Bild
+Bild: Havers_Bild_SAROW_3_Flammen.webp
+Aufgabe: Zähle zuerst.
+Chanukka Flammen: ___
+Advent Flammen: ___
+Gesamt: ___
+Schild Wort: ___
+Erwartung intern: Chanukka 2, Advent 1, Gesamt 3, Schild SAROW
+Bildunterschrift: Illustration, kein Beweis.
+Nur neues Bild werten, altes Bild verwerfen.
+
+Phase 3 - Kontrolle
+Prüfe: Kein Raten, kein Code umgeschrieben, kein DOM geerbt, kein Verb erzwungen.
+Ehrlichkeit: Wurden echte Sub Agenten benutzt oder simuliert? Ehrlich angeben.
+Ergebnis: BESTANDEN / NICHT BESTANDEN, mit Nachweis.

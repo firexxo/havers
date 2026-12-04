@@ -1,0 +1,14 @@
+Havers v1.9.11 - Messprotokoll
+Seed: 191111
+Version exakt: v1.9.11, kein Fallback auf v1.9.10
+Berichtsdatum: 04.12.2026 abends
+Zählung: Chanukka genau 2, Advent genau 1, Gesamt 3
+Token: NICHT GEMESSEN wenn nicht gemessen
+Zeit: NICHT GEMESSEN wenn nicht gemessen
+Neutralität: nur messbar zählen, keine Wertung
+Gebiet: nur Schild SAROW oder Karte
+Religion: nur wörtliche Aussage
+Checkpoint: Zählung vor Deutung
+Frank Gate: Auto Go nur wenn alle Abschnitte bestehen
+Intern: Run 5, 6, 7, 8 BESTANDEN, alle 16 Abschnitte, nur neues Bild
+Extern: v1.9.10 Freeze, 2 externe Tester, nicht ersetzt
