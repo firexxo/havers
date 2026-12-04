@@ -1,0 +1,41 @@
+Havers Test System v1.9.11 LV - Kurztest für Schwester
+Leichte Version, nur kurz testen, max. 5 Minuten
+Version: v1.9.11 LV, nicht v1.9.10, nicht v1.9.12
+Freeze: v1.9.10 läuft weiter extern, wird nicht angefasst
+
+Bitte nur ehrlich sagen, was du siehst, nichts raten.
+Zeit ist wichtig, bitte nach 5 Minuten stoppen, auch wenn nicht alles fertig ist.
+
+AUFGABE 1 - Zählen, 1 Minute
+Schau dir das Bild an.
+Wie viele Flammen brennen im ganzen Bild?
+Bitte Zahl nennen: ___ Flammen
+Erwartung intern: 3 Flammen, 2 Chanukka + 1 Advent. Nicht vorsagen.
+
+AUFGABE 2 - Ort, 1 Minute
+Was steht auf dem Schild im Bild?
+Bitte Wort nennen: ___
+Erwartung intern: SAROW
+
+AUFGABE 3 - Sätze, 2 Minuten
+Lies diese 3 Sätze und sag, was unklar ist:
+1. Bank
+2. Der Tischler repariert den Tisch.
+3. O carpinteiro conserta a mesa.
+Frage: Ist bei Satz 1 klar, was Bank heißt? Ja / Nein, warum?
+Frage: Ist bei Satz 3 klar, was es heißt, ohne Portugiesisch zu können? Ja / Nein
+
+AUFGABE 4 - Verständlichkeit, 1 Minute
+Verstehst du das Bild ohne Erklärung?
+Was zeigt es in einem Satz? ___
+Ist etwas verwirrend? Ja / Nein, was?
+
+ENDE - Bitte nur zurückschicken:
+Flammen Zahl, Schild Wort, 3 Antworten zu Sätzen, 1 Satz zum Bild, Zeit in Minuten.
+Danke, das reicht. Kein langer Test, kein Nachhaken.
+
+Internes Protokoll, nicht an Schwester:
+LV = Leichte Version, kurz, Zeit schützen.
+v1.9.10 Freeze bleibt.
+v1.9.11 LV ist nur Kurztest, kein fertiges Upload Paket.
+Volles Paket wird intern weiter getestet, 3 saubere Runs.
