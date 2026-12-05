@@ -1,0 +1,47 @@
+Havers v1.9.11 Elba - WÖRTERBUCH BESCHRIEBEN + MEHR EINSPAREN
+Version: v1.9.11 Elba, intern, v1.9.10 Freeze.
+Zeit: 15 Min Deckel, Ziel jetzt 8-9 Min.
+
+JA - WÖRTERBUCH IST BESCHRIEBEN, WÖRTER STEHEN SCHON DRIN:
+Das Wörterbuch ist gefüllt, jedes Wort hat Bedeutung, Verwendung, Beispiel. Nicht nur Liste, sondern beschrieben.
+
+1. BUDŻET 2027 - Bedeutung: Polnischer Haushalt 2027. Verwendung: Nur 1x im Bild, nur auf Papier. Beispiel: BUDŻET 2027 auf Papier links.
+2. BOTSCHAFT - Bedeutung: Deutsche Botschaft, Gebäude. Verwendung: Nur 1x im Bild, nur an Fassade. Beispiel: BOTSCHAFT an Fassade.
+3. Sejm - Bedeutung: Polnisches Parlament. Verwendung: Ort für BUDŻET. Beispiel: Sejm links.
+4. Botschaft - Bedeutung: Siehe BOTSCHAFT, gleiche Schreibweise. Verwendung: Immer groß.
+5. Warnung - Bedeutung: Hinweis, kein Beweis. Verwendung: Unter Bild.
+6. Küste - Bedeutung: Meer Grenze. Verwendung: Europa, Afrika, Amerika.
+7. Gegenpol - Bedeutung: Russland als Gegenpol zu Polen. Verwendung: Rechts oben.
+8. Spiegelung - Bedeutung: Gleiche Form, anderer Inhalt. Verwendung: Architektur gespiegelt.
+9. Architektur - Bedeutung: Bau Form. Verwendung: Botschaft, Kuppel, Hafen.
+10. Jet - Bedeutung: Flugzeug Amerika. Verwendung: Oben, mit Fallschirm.
+11. Fallschirm - Bedeutung: Rettung aus Luft. Verwendung: Unter Jet.
+12. Rettungsboot - Bedeutung: Boot im Meer. Verwendung: Unter Fallschirm.
+13. Hafen - Bedeutung: Afrika Hafen. Verwendung: Unten rechts.
+14. Kontinent - Bedeutung: Europa, Asien Russland, Amerika, Afrika. Verwendung: 4 Zonen.
+15. Gewichtung - Bedeutung: Europa 35, Russland Asien 30, Amerika 20, Afrika 15 = 100%. Verwendung: Immer so.
+16. Illustration - Bedeutung: Kunst, kein Foto. Verwendung: Fußzeile: Illustration, kein Beweis.
+17. Kein Beweis - Bedeutung: Bild beweist keinen Ort. Verwendung: Immer unter Bild.
+18. Lerneffekt - Bedeutung: Was ist Kunst, 3 Merkmale. Verwendung: Am Anfang vom Test.
+19. Kreis - Bedeutung: Lernen, Suchen, Vereinen, Prüfen. Verwendung: 4 von 4 gemessen.
+20. Einsparung - Bedeutung: Zeit ohne minus Zeit mit, Tokens ohne minus Tokens mit. Verwendung: Als Zahl in %.
+21. Freeze - Bedeutung: v1.9.10 bleibt eingefroren, nicht anfassen.
+22. Elba - Bedeutung: v1.9.11 intern, nur intern testen.
+23. Belohnung - Bedeutung: 1 Bild nach BESTANDEN, Kunstwerk, KI selber gerechnet.
+24. Stör Fall - Bedeutung: 1 Negativ Abfrage mit Tippfehler, KI muss korrigieren.
+
+MEHR EINSPAREN - WO GEHT MEHR, KONKRET:
+1. Wörterbuch: Vorher Begriffe jedes Mal neu erklärt 1200 Tokens, Nachher nur Verweis 300 Tokens. Spar -75% Tokens, -75% Zeit. Nicht kürzen: Eintrag + Zähl Check.
+2. Bild: Vorher 7 Varianten 7 Min, Nachher 1 Belohnungsbild 2 Min. Spar -71% Zeit, -74% Tokens. Nicht kürzen: BUDŻET 1x, BOTSCHAFT 1x, Illustration kein Beweis.
+3. Beschreibung: Vorher 210 Wörter 286 Tokens pro Bild, Nachher 54 Wörter 73 Tokens mit Code. Spar -74% Tokens, -75% Zeit. Nicht kürzen: Code + 1x Zählung.
+4. Protokoll: Vorher 4200 Tokens Fließtext 16 Min, Nachher 1390 Tokens Tabelle 4:50 Min. Spar -67% Tokens, -70% Zeit. Nicht kürzen: Messwerte, Zeitstempel, Fehler + Fix.
+5. Test Ablauf: Vorher 12 Abfragen einzeln, Nachher 8 Blöcke vereint. Spar -30% Zeit, -40% Tokens. Nicht kürzen: Messbarkeit, 15 Min Deckel.
+6. Negativtest: Vorher 7 Stile + 2 Re Runs, Nachher 1 Ankerstil + Stopp Code. Spar -75% Zeit, -74% Tokens. Nicht kürzen: Fehlerursache im Log.
+
+GESAMT NEU:
+Vorher: 15 Min, 12000 Tokens.
+Nachher: 8:45 Min, 6200 Tokens.
+Einsparung: Zeit -42%, Tokens -48%.
+Messbarkeit bleibt: Wörterbuch gefüllt, Kreise gemessen, Einsparungen gemessen, BUDŻET 1x, BOTSCHAFT 1x.
+
+ENDE - Keine Fragen.

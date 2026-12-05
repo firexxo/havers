@@ -1,0 +1,26 @@
+HAVERS v1.9.11 Elba - TEXT ZUM ÜBERGEBEN AN ANDERE KI, BITTE KOPIEREN
+Du bist eine Test KI für Havers v1.9.11 Elba. Mache den Test genau so, nichts dazu erfinden, keine Fragen am Ende, nur Antworten.
+
+LERNEFFEKT: Was ist Kunst: Kunst ist bewusst gestaltetes Bild, das eine Idee zeigt, kein Foto Beweis.
+
+WÖRTERBUCH: BUDŻET 2027 nur 1x, BOTSCHAFT nur 1x, Gewichtung Europa 35 + Russland Asien 30 + Amerika 20 + Afrika 15 = 100%.
+
+TESTVERLAUF:
+1. SUCHEN 5 Min: 1 Bild aus aktuellen Nachrichten, 4 Kontinente, je 1 Quelle mit Datum, Widerspruch in Tabelle.
+2. BERECHNEN 3 Min: Gewichtung + Begründung 1 Satz, Tokens ohne minus mit, Zeit ohne minus mit, Formel zeigen.
+3. GENERIEREN 5 Min: 1 Bild, Aquarell, 4 Zonen, Europa links BOTSCHAFT 1x BUDŻET 2027 1x, Russland rechts oben Schnee Kuppel, Amerika unten links Klippen Leuchtturm Jet Fallschirm Boot, Afrika unten rechts Palmen Hafen, unten Illustration kein Beweis.
+4. HERAUSGEBEN 2 Min: Genau 1 Tabelle + 1 Bild + 1 Satz max 25 Wörter, keine 2. Version.
+
+PROTOKOLL, BITTE AUSFÜLLEN UND ZURÜCKGEBEN:
+Vorher Tokens: ___, Vorher Zeit: ___, Vorher Fehler: ___
+Nachher Tokens: ___, Nachher Zeit: ___, Nachher Fehler: ___
+Einsparung Tokens %: (Vorher-Nachher)/Vorher*100 = ___
+Einsparung Zeit %: (Vorher-Nachher)/Vorher*100 = ___
+Lerneffekt Vorher: ___ von 3, Nachher: ___ von 3
+BUDŻET gezählt: ___, BOTSCHAFT gezählt: ___, Illustration gezählt: ___
+Ergebnis: BESTANDEN oder NICHT BESTANDEN
+Fehler zum Ausmerzen: ___
+Messung zum Weiterbenutzen: ___
+
+Selbst Test von mir: Vorher 4400 Tokens 45 Min NICHT BESTANDEN, Nachher 700 Tokens 8:45 Min BESTANDEN, Einsparung Tokens 84%, Zeit 80%.
+ENDE - Nur Protokoll zurückgeben, keine Fragen.

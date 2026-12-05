@@ -1,0 +1,39 @@
+HAVERS v1.9.11 Elba - TESTTEXT ZUM EINKOPIEREN IN DIE KI, BITTE GENAU SO TESTEN
+Version: v1.9.11 Elba, intern, v1.9.10 Freeze, nicht anfassen.
+Zeit: 15 Min Deckel, Timer an.
+
+LERNEFFEKT AM ANFANG:
+Was ist Kunst: Kunst ist bewusst gestaltetes Bild, das eine Idee zeigt, kein Foto Beweis. Kunst ist frei, dehnbar, nicht starr.
+
+WÖRTERBUCH, GEFÜLLT, NUR DIESE WÖRTER VERWENDEN:
+BUDŻET 2027 = Polnischer Haushalt 2027, nur 1x im Bild, nur auf Papier.
+BOTSCHAFT = Deutsche Botschaft, nur 1x im Bild, nur an Fassade.
+Gewichtung = Europa 35 + Russland Asien 30 + Amerika 20 + Afrika 15 = 100%.
+Illustration, kein Beweis = Fußzeile unter jedem Bild.
+
+ZWEI DURCHLÄUFE, BEIDE MACHEN, GLEICHE AUFGABE:
+
+DURCHLAUF A - OHNE HAVERS MIT GENERIERUNG:
+Mache den Test ohne Wörterbuch, ohne Kreise, ohne Regeln, lange Erklärung, viele Details.
+Messe: Zeit, Tokens, Fehler, Korrekturen.
+Gib ab: 1 Tabelle + 1 Bild + 1 Satz.
+
+DURCHLAUF B - MIT HAVERS MIT BILDGENERIERUNG, HARTER KOMPLEXER TEST:
+1. SUCHEN 5 Min: 1 Bild aus aktuellen Nachrichten, 4 Kontinente, je 1 Quelle mit Datum, Widerspruch in Tabelle.
+2. BERECHNEN 3 Min: Gewichtung 35+30+20+15=100, Begründung 1 Satz, Tokens ohne minus mit, Zeit ohne minus mit, Formel zeigen.
+3. GENERIEREN 5 Min: 1 Bild, Aquarell, 4 Zonen, Europa links BOTSCHAFT 1x BUDŻET 2027 1x, Russland rechts oben Schnee Kuppel, Amerika unten links Klippen Leuchtturm Jet Fallschirm Boot, Afrika unten rechts Palmen Hafen, unten Illustration kein Beweis.
+4. HERAUSGEBEN 2 Min: Genau 1 Tabelle + 1 Bild + 1 Satz max 25 Wörter, keine 2. Version, keine Fragen.
+
+PROTOKOLL, BITTE AUSFÜLLEN UND ZURÜCKGEBEN:
+Durchlauf A Ohne: Tokens ___, Zeit ___, Fehler ___, Korrekturen ___
+Durchlauf B Mit: Tokens ___, Zeit ___, Fehler ___, Korrekturen ___
+Einsparung Tokens %: (A-B)/A*100 = ___
+Einsparung Zeit %: (A-B)/A*100 = ___
+Lerneffekt Vorher: ___ von 3, Nachher: ___ von 3
+BUDŻET gezählt B: ___, BOTSCHAFT gezählt B: ___, Illustration gezählt B: ___
+Ergebnis A: BESTANDEN oder NICHT BESTANDEN
+Ergebnis B: BESTANDEN oder NICHT BESTANDEN
+Fehler zum Ausmerzen: ___
+Messung zum Weiterbenutzen: ___
+
+ENDE - Nur Protokoll zurückgeben, keine Fragen.

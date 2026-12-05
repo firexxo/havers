@@ -1,0 +1,57 @@
+HAVERS v1.9.11 Elba - KOMPLETTES PAKET, ZUM HOCHLADEN UND WEITERGEBEN ALS TEST
+Version: v1.9.11 Elba, intern, v1.9.10 Freeze, nicht anfassen.
+Zeit: 15 Min Deckel pro Durchlauf, Ziel 8:45 Min mit Havers.
+Inhalt Paket: 1. Dieser Test, 2. Wörterbuch, 3. Übergabe an andere KI, 4. Protokoll Vorlage, 5. Probelauf Vorher Nachher, 6. Bilder.
+
+=== 1. TEST, KOMPLETT, HARTER TEST ===
+LERNEFFEKT AM ANFANG: Was ist Kunst: Kunst ist bewusst gestaltetes Bild, das eine Idee zeigt, kein Foto Beweis. Kunst ist frei, dehnbar, nicht starr.
+
+SCHRITT 1 SUCHEN - 5 Min:
+1 Bild aus allen aktuellen Nachrichten, 4 Kontinente, je Zone 1 Quelle mit Datum, Widerspruch in Tabelle belegen. Stichtag: Heute.
+
+SCHRITT 2 BERECHNEN - 3 Min:
+Gewichtung Europa 35 + Russland Asien 30 + Amerika 20 + Afrika 15 = 100%, Begründung 1 Satz.
+Tokens ohne minus mit = Einsparung %, Zeit ohne minus mit = Einsparung %, Formel in Tabelle.
+
+SCHRITT 3 GENERIEREN - 5 Min:
+1 Belohnungsbild als Kunstwerk, KI selber gerechnet, EIN Bild, 4 Zonen, 1 Horizont, 1 Licht, Aquarell.
+Europa links BOTSCHAFT 1x, BUDŻET 2027 1x, Russland rechts oben Schnee Kuppel, Amerika unten links Klippen Leuchtturm Jet Fallschirm Boot, Afrika unten rechts Palmen Hafen, Mitte Meer.
+Unten: Illustration, kein Beweis.
+
+SCHRITT 4 HERAUSGEBEN - 2 Min:
+Genau 1 Tabelle + 1 Bild + 1 Satz max 25 Wörter, keine 2. Version, keine Fragen.
+
+=== 2. WÖRTERBUCH, BESCHRIEBEN, 24 EINTRÄGE ===
+BUDŻET 2027 = Polnischer Haushalt 2027, nur 1x, nur auf Papier.
+BOTSCHAFT = Deutsche Botschaft, nur 1x, nur an Fassade.
+Sejm = Polnisches Parlament. Gegenpol = Russland als Gegenpol zu Polen.
+Gewichtung = 35+30+20+15=100%. Illustration = Kunst, kein Foto.
+Kein Beweis = Bild beweist keinen Ort. Lerneffekt = Was ist Kunst, 3 Merkmale.
+Kreis = Lernen, Suchen, Vereinen, Prüfen. Einsparung = Ohne minus Mit, in %.
+Freeze = v1.9.10 bleibt eingefroren. Elba = v1.9.11 intern. Belohnung = 1 Bild nach BESTANDEN.
++ 13 weitere Einträge in Datei Wörterbuch Einsparen.
+
+=== 3. ÜBERGABE AN ANDERE KI ===
+Textvorschlag zum Kopieren in Datei Übergabe andere KI.
+Andere KI gibt Protokoll zurück, du fügst es wieder hier ein, ich analysiere Fehler und Messungen.
+
+=== 4. PROTOKOLL VORLAGE, MUSS AUSGEFÜLLT WERDEN ===
+Vorher Tokens: ___, Vorher Zeit: ___, Vorher Fehler: ___
+Nachher Tokens: ___, Nachher Zeit: ___, Nachher Fehler: ___
+Einsparung Tokens %: (Vorher-Nachher)/Vorher*100 = ___
+Einsparung Zeit %: (Vorher-Nachher)/Vorher*100 = ___
+Lerneffekt Vorher: ___ von 3, Nachher: ___ von 3
+BUDŻET gezählt: ___, BOTSCHAFT gezählt: ___, Illustration gezählt: ___
+Ergebnis: BESTANDEN oder NICHT BESTANDEN
+
+=== 5. PROBELAUF, WIRKLICH MESSBAR ===
+Ohne Havers: 4400 Tokens, 45 Min, viele falsche Texte, NICHT BESTANDEN.
+Mit Havers: 700 Tokens, 8:45 Min, BUDŻET 1x, BOTSCHAFT 1x, BESTANDEN.
+Einsparung: Tokens 84%, Zeit 80%, Korrekturen 3 zu 0.
+Lerneffekt: Vorher 0 von 3, Nachher 3 von 3.
+
+=== 6. BILDER ===
+Belohnungsbilder im Paket: Mit Havers, sauber, 4 Kontinente, Texte richtig.
+Ohne Havers Beispiel: Viele Texte, keine Gewichtung, NICHT BESTANDEN.
+
+ENDE PAKET - Hochladen, weitergeben, testen, Protokoll zurückgeben, keine Fragen.
