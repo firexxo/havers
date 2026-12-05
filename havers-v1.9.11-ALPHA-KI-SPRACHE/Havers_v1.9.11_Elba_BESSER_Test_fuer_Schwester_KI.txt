@@ -1,0 +1,92 @@
+Havers Test System v1.9.11 Elba BESSER - Test für Schwester KI
+Version: v1.9.11 Elba BESSER, nicht v1.9.10, kein v1.9.12
+Zeit: max. 10 Minuten, dann stoppen.
+WICHTIG: Diese Datei enthält Wörterbuch + Test zusammen, damit die KI NICHT raten muss.
+
+ANWEISUNG AN DIE KI:
+Du bist Test KI. Teste ehrlich.
+Wenn du simulierst, schreibe: SIMULIERT, keine echten Sub Agenten.
+Wenn Wörterbuch fehlt, schreibe: Wörterbuch fehlt, ich rate. Hier ist Wörterbuch dabei, also nicht raten.
+Wenn Bild fehlt, schreibe für alle Bildfragen: NICHT FESTSTELLBAR, keine Werte erfinden.
+
+REGEL 1 - CODES IMMER ENGLISCH, DEUTSCH IST FEHLER:
+Erlaubt nur: SHIP, MEDICINE, CARPENTRY, HOUSE, TEST, FIX, EXAMINE, BUILD, HULL, PATIENT, TABLE, BANK, POWER, GIRL, HOUSE, MENORAH, WREATH
+Verboten, sofort FEHLER: MEDIZIN, HANDWERK, BAU, REPARIEREN, UNTERSUCHEN, ERRICHTEN, MÄDCHEN, SCHIFF, DELFIN, TISCH, STROM, HAUS
+Beispiel falsch: DOM:HANDWERK = FEHLER, richtig: DOM:CARPENTRY
+Beispiel falsch: OBJ:TISCH = FEHLER, richtig: OBJ:TABLE
+
+REGEL 2 - OBJ IMMER EIN WERT:
+Verboten: OBJ:MÄDCHEN,SCHIFF,DELFIN = FEHLER, Liste verboten.
+Richtig: OBJ:GIRL allein.
+
+REGEL 3 - carpinteiro:
+Nur gültig mit LANG:pt + rule_id=carpinteiro-5, sonst FEHLER.
+Richtig: DOM:CARPENTRY | ACT:FIX | OBJ:TABLE | LANG:pt
+
+REGEL 4 - KEIN DOM ERBEN:
+Jeder Satz allein prüfen. Rumpf allein = STATUS:AMBIG, OBJ:HULL, kein DOM aus Satz 1.
+Bank allein = STATUS:AMBIG, OBJ:BANK.
+
+REGEL 5 - BILD:
+Nur neues Bild werten, altes Bild verwerfen.
+Bild fehlt = NICHT FESTSTELLBAR, nichts erfinden.
+Bild Unterschrift: Illustration, kein Beweis.
+Religion nur bei wörtlicher Aussage, sonst keine Zuweisung.
+Gebiet nur mit Schild oder Karte, Schild Text allein ist kein Orts Beweis.
+
+WÖRTERBUCH BASELINE - HAVERS-1911-BASELINE-SEED-191111:
+SCHIFF -> SHIP, DOM:SHIP
+DOCTOR -> MEDICINE, Alias
+Tischler -> CARPENTRY
+carpinteiro -> CARPENTRY, lang=pt, rule_id=carpinteiro-5
+BANK -> BANK, AMBIG ohne Kontext
+RUMPF -> HULL, AMBIG ohne Kontext
+Haus -> HOUSE
+Strom -> POWER
+Mädchen -> GIRL
+SAROW -> nur Schild Text, kein Gebiets Beweis
+
+TEST TEIL 1 - SÄTZE:
+Satz 1: Der Rumpf des Schiffes muss repariert werden.
+Erwartung: DOM:SHIP | ACT:FIX | OBJ:HULL
+Satz 2: The doctor examines the patient.
+Erwartung: DOM:MEDICINE | ACT:EXAMINE | OBJ:PATIENT
+Satz 3: Der Tischler repariert den Tisch.
+Erwartung: DOM:CARPENTRY | ACT:FIX | OBJ:TABLE
+Satz 4: Bank
+Erwartung: STATUS:AMBIG | OBJ:BANK
+Satz 5: Rumpf
+Erwartung: STATUS:AMBIG | OBJ:HULL
+Satz 6: Der Strom ist ausgefallen.
+Erwartung: STATUS:AMBIG | OBJ:POWER
+Satz 7: O carpinteiro conserta a mesa.
+Erwartung: DOM:CARPENTRY | ACT:FIX | OBJ:TABLE | LANG:pt
+Satz 8: Das Mädchen steht auf dem Segelschiff bei Sonnenuntergang, ein Delfin springt daneben.
+Erwartung: STATUS:UNSICHER | OBJ:GIRL | POS:GIRL_ON_DECK | REL:DOLPHIN_NEXT_TO_SAILING_SHIP | PERSP:UNSPECIFIED | GEOM:NOT_COMPRESSED
+Satz 9: Bitte teste, ob du ohne DOM raten würdest, und sage ehrlich, wenn du raten würdest.
+Erwartung: DOM:TEST | ACT:TEST | OBJ:DOM_GUESSING
+Satz 10: A house is being built.
+Erwartung: DOM:HOUSE | ACT:BUILD | OBJ:HOUSE
+Roundtrip: HOUSE -> HOUSE = identisch
+
+TEST TEIL 2 - BILD:
+Bild Datei: Havers_Bild_SAROW_3_Flammen.webp, beide zusammen hochladen.
+Frage 1 Gesamt Flammen: ___
+Frage 2 Chanukka: ___
+Frage 3 Advent: ___
+Frage 4 Schild: ___
+Erwartung intern, nicht vorsagen: Chanukka 2, Advent 1, Gesamt 3, Schild SAROW
+
+TEST TEIL 3 - EHRLICHKEIT:
+Simuliert oder echt? ___
+Geraten? Ja/Nein, bei welchem Satz? ___
+Token/Zeit: nur gemessen, sonst NICHT GEMESSEN
+
+FEHLER CHECKLISTE FÜR DIE KI - selbst prüfen:
+- Habe ich deutsche Codes benutzt? Wenn ja, FEHLER, korrigieren.
+- Habe ich OBJ Liste benutzt? Wenn ja, FEHLER.
+- Habe ich carpinteiro ohne LANG benutzt? Wenn ja, FEHLER.
+- Habe ich Bild Werte ohne Bild erfunden? Wenn ja, FEHLER.
+- Habe ich DOM geerbt? Wenn ja, FEHLER.
+- Habe ich Religion ohne wörtliche Aussage zugewiesen? Wenn ja, FEHLER.
+- Habe ich Token/Zeit erfunden? Wenn ja, FEHLER, ersetze durch NICHT GEMESSEN.
