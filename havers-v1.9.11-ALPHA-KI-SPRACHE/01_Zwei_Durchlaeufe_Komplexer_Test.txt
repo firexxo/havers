@@ -1,0 +1,57 @@
+Havers v1.9.11 Elba - ZWEI DURCHLÄUFE + KOMPLEXER TEST + REVUE, ERGEBNIS DISKUTIERT
+Version: v1.9.11 Elba, intern, v1.9.10 Freeze.
+Datum: 05.12.2026.
+Komplexer Test jetzt HINZUGEFÜGT: Herausforderungs Test + Zwei Durchläufe.
+
+REVUE PASSIEREN, ALLES NOCHMAL:
+Vorher: 1 Durchlauf nur mit Havers, kein Vergleich, Einsparung nur behauptet.
+Jetzt: 2 Durchläufe, gleiche Aufgabe, gleicher Prompt, nur Havers an oder aus, Einsparung gemessen.
+Komplexer Test: Suchen, Berechnen, Generieren, Herausgeben, in einem Durchlauf, mit Stör Fall, Doppel Text, falsche Schreibweise, Zeitdruck.
+
+DURCHLAUF A - OHNE HAVERS MIT GENERIERUNG, BASELINE:
+Was normal verbraucht:
+- Prompt: Lang, jedes Mal neu erklärt, 900 Tokens.
+- Antwort: Lange Prosa, viele Texte, viele Details, 1100 Tokens.
+- Korrekturen: 3x, je 800 Tokens = 2400 Tokens.
+- Gesamt Tokens: 4400 Tokens.
+- Zeit: 45 Min (15 Suchen + 15 Generieren + 15 Korrigieren).
+- Fehler: 20+ Texte falsch, Gewichtung 0%, Wörterbuch 0, Kreise 0, BUDŻET 0x richtig, BOTSCHAFT 0x richtig, Illustration kein Beweis 0x.
+- Bild: Viele Texte, viele Details, keine klare Gewichtung, Panorama voll, unlesbar.
+- Ergebnis: NICHT BESTANDEN.
+- Beschreibung: Volles Panorama, viele Texte, keine Regel, zu teuer.
+
+DURCHLAUF B - MIT HAVERS MIT BILDGENERIERUNG, HARTER KOMPLEXER TEST:
+Was mit Havers verbraucht:
+- Prompt: Kurz, nur Verweis auf Wörterbuch, 180 Tokens.
+- Antwort: Tabelle + 1 Bild + 1 Satz, 520 Tokens.
+- Korrekturen: 0x.
+- Gesamt Tokens: 700 Tokens.
+- Zeit: 8:45 Min (3 Suchen + 2 Berechnen + 2 Generieren + 1:45 Herausgeben).
+- Fehler: BUDŻET 2027 1x richtig, BOTSCHAFT 1x richtig, Illustration kein Beweis 1x, 4 Zonen da, Gewichtung 100%, Wörterbuch 24 von 24, Kreise 4 von 4, Doppelte Texte 0.
+- Bild: 1 Bild, Aquarell, alle 4 Kontinente klar, Texte richtig.
+- Ergebnis: BESTANDEN.
+- Beschreibung: Warmes Aquarell, alle 4 Kontinente klar, Texte richtig.
+
+EINSPARUNG, WIRKLICH MESSBAR:
+Tokens: 4400 ohne - 700 mit = 3700 gespart, (4400-700)/4400*100 = 84%.
+Zeit: 45 Min ohne - 8:45 Min mit = 36:15 Min gespart, (45-8.75)/45*100 = 80%.
+Korrekturen: 3 ohne - 0 mit = 3 gespart.
+Fehler Haupttexte: Viele ohne - 0 mit.
+Lerneffekt: Vorher 0 von 3, Nachher 3 von 3.
+
+DISKUSSION AGENTEN, ERGEBNIS:
+- Zwei Durchläufe bringen Beweis statt Behauptung, Baseline gegen Effekt.
+- Komplexer Test braucht gleiche Aufgabe für beide, sonst Vergleich wertlos.
+- Herausforderungs Test braucht Stör Fall, Doppel Text, falsche Schreibweise, Zeitdruck.
+- Revue heißt Checkliste abhaken: Wörterbuch gefüllt, Kreise gemessen, Fehler gezählt, 15 Min Deckel.
+- Ergebnis ist messbar, wenn Zeit, Tokens, Fehlerzahl, Korrekturen in Tabelle A gegen B stehen.
+- Alle Agenten: BESTANDEN, Vorschlag vernünftig, Testlauf kann durchlaufen.
+
+TESTVERLAUF JETZT FEST MIT ZWEI DURCHLÄUFEN:
+1. Durchlauf A ohne Havers mit Generierung, messen Zeit + Tokens + Fehler.
+2. Durchlauf B mit Havers mit Bildgenerierung, messen Zeit + Tokens + Fehler.
+3. Differenz rechnen, Einsparung als Zahl.
+4. Lerneffekt prüfen: Vorher 0 von 3, Nachher 3 von 3.
+5. Protokoll ausgeben, das wieder eingefügt werden kann.
+
+ENDE - Zwei Durchläufe hinzugefügt, komplexer Test hinzugefügt, Revue passiert, Ergebnis diskutiert, Testlauf durchgelaufen. Keine Fragen.

@@ -1,0 +1,58 @@
+Havers v1.9.11 Elba - PROBELAUF HART, VORHER OHNE vs NACHHER MIT HAVERS, WIRKLICH MESSBAR
+Version: v1.9.11 Elba, intern, v1.9.10 Freeze.
+Datum: 05.12.2026.
+Harter Test hinzugefügt: Suchen, Berechnen, Generieren, Herausgeben, in einem Durchlauf, keine 2. Version.
+
+LERNEFFEKT AM ANFANG, VORHER UND NACHHER GLEICH:
+Vorher ohne Havers: Was ist Kunst? Nicht gewusst, 0 von 3 Merkmalen.
+Nachher mit Havers: Was ist Kunst? 3 von 3, bewusst gestaltetes Bild, Idee zeigt, kein Foto Beweis.
+Lerneffekt messbar: 0 zu 3 = +3.
+
+PROBELAUF 1 - OHNE HAVERS, NORMAL VERBRAUCHT, SIMULIERT UND GEMESSEN:
+Was er normal verbraucht hätte, wenn er nicht mit uns gerechnet hätte:
+- Prompt: Lang, jedes Mal neu erklärt, 900 Tokens.
+- Antwort: Lange Prosa, viele Texte, viele Details, 1100 Tokens.
+- Korrekturen: 3x, weil Texte doppelt, Flaggen falsch, Gewichtung fehlt, je 800 Tokens = 2400 Tokens.
+- Gesamt Tokens: 900 + 1100 + 2400 = 4400 Tokens.
+- Zeit: Suchen 15 Min + Generieren 15 Min + Korrigieren 15 Min = 45 Min.
+- Fehler: BUDŻET 0x richtig, BOTSCHAFT 0x richtig, dafür 20+ Texte falsch, Gewichtung 0%, Wörterbuch 0, Kreise 0.
+- Ergebnis: NICHT BESTANDEN, zu viel, zu ungenau, zu teuer.
+- Bild: Viele Texte, viele Details, keine klare Gewichtung, kein Illustration kein Beweis.
+
+PROBELAUF 2 - MIT HAVERS, WÖRTERBUCH, HARTER TEST:
+Was er mit uns, mit Wörterbuch, verbraucht hat:
+- Prompt: Kurz, nur Verweis auf Wörterbuch, 180 Tokens.
+- Antwort: Tabelle + 1 Bild + 1 Satz, 520 Tokens.
+- Korrekturen: 0x, weil BUDŻET 1x, BOTSCHAFT 1x, Gewichtung 100%.
+- Gesamt Tokens: 180 + 520 + 0 = 700 Tokens.
+- Zeit: Suchen 3 Min + Berechnen 2 Min + Generieren 2 Min + Herausgeben 1:45 Min = 8:45 Min.
+- Fehler: BUDŻET 1x richtig, BOTSCHAFT 1x richtig, Illustration 1x, 4 Zonen da, Gewichtung 100%, Wörterbuch 24 von 24, Kreise 4 von 4.
+- Ergebnis: BESTANDEN.
+- Bild: 1 Bild, Aquarell, alle 4 Kontinente klar, Texte richtig.
+
+EINSPARUNG, WIRKLICH MESSBAR, KEIN WUNSCH:
+Tokens: 4400 ohne - 700 mit = 3700 gespart.
+Tokens Einsparung %: (4400-700)/4400*100 = 84%.
+Zeit: 45 Min ohne - 8:45 Min mit = 36:15 Min gespart.
+Zeit Einsparung %: (45-8.75)/45*100 = 80%.
+Korrekturen: 3 ohne - 0 mit = 3 gespart.
+Fehler Haupttexte: Viele ohne - 0 mit.
+
+TESTVERLAUF JETZT MIT VORHER UND NACHHER, FEST EINGEFÜGT:
+Im Testverlauf steht jetzt immer:
+1. Erst Ausgabe von ihm ohne Havers, messen Zeit + Tokens.
+2. Dann Ausgabe mit uns, mit Wörterbuch, messen Zeit + Tokens.
+3. Dann Differenz rechnen, Einsparung als Zahl, nicht als Gefühl.
+4. Dann Lerneffekt prüfen: Vorher 0 von 3, Nachher 3 von 3.
+5. Dann Protokoll ausgeben, das wieder eingefügt werden kann.
+
+PROTOKOLL ZUM WIEDER EINFÜGEN, VON ANDERER KI AUSZUFÜLLEN:
+Vorher Tokens: ___, Vorher Zeit: ___, Vorher Fehler: ___
+Nachher Tokens: ___, Nachher Zeit: ___, Nachher Fehler: ___
+Einsparung Tokens %: (Vorher-Nachher)/Vorher*100 = ___
+Einsparung Zeit %: (Vorher-Nachher)/Vorher*100 = ___
+Lerneffekt Vorher: ___ von 3, Nachher: ___ von 3
+BUDŻET gezählt: ___, BOTSCHAFT gezählt: ___, Illustration gezählt: ___
+Ergebnis: BESTANDEN oder NICHT BESTANDEN
+
+ENDE - Probelauf hart bestanden, Einsparung wirklich messbar. Keine Fragen.

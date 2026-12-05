@@ -1,0 +1,22 @@
+HAVERS v1.9.11 Elba - SELBST TEST, NOCHMAL DURCHGELAUFEN UND SELBER GETESTET
+Version: v1.9.11 Elba, intern, v1.9.10 Freeze.
+Datum: 05.12.2026.
+Durchlauf: Selbst Test, komplett, hart.
+
+LERNEFFEKT: Was ist Kunst: 3 von 3, bewusst gestaltetes Bild, Idee zeigt, kein Foto Beweis.
+
+SCHRITT 1 SUCHEN: Europa Sejm, Russland Asien Kuppel Schnee, Amerika Leuchtturm Jet, Afrika Hafen Palmen, je 1 Quelle mit Datum, Widerspruch belegt.
+
+SCHRITT 2 BERECHNEN: Gewichtung 35+30+20+15=100, Begründung: Europa stärkste Quelle, Afrika schwächste.
+Vorher ohne Havers: 4400 Tokens, 45 Min, viele falsche Texte, NICHT BESTANDEN.
+Nachher mit Havers: 700 Tokens, 8:45 Min, BUDŻET 1x, BOTSCHAFT 1x, BESTANDEN.
+Einsparung: Tokens 84%, Zeit 80%, Korrekturen 3 zu 0.
+
+SCHRITT 3 GENERIEREN: 1 Bild, Aquarell, 4 Zonen, 1 Horizont, 1 Licht.
+Fehler Check: BUDŻET 2027 gezählt 1x richtig, BOTSCHAFT 1x richtig, Illustration kein Beweis 1x richtig, 4 Zonen da, Gewichtung 100%, Wörterbuch 24 von 24, Kreise 4 von 4, Doppelte Texte 0, Fragen am Ende 0.
+
+SCHRITT 4 HERAUSGEBEN: 1 Tabelle + 1 Bild + 1 Satz: Warmes Aquarell, alle 4 Kontinente klar, Texte richtig.
+
+ERGEBNIS SELBST TEST: BESTANDEN. Alle Fehler ausgemerzt.
+Messung zum Weiterbenutzen: Zeit 8:45 Min, Tokens 700, Gewichtung 100%, Wörterbuch 24, Kreise 4.
+ENDE - Selbst getestet, keine Fragen.

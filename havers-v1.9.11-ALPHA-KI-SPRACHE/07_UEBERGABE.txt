@@ -1,0 +1,115 @@
+HAVERS v1.9.11 Elba - ÜBERGABE ZUR ANDEREN KI, ZUM KOPIEREN UND EINSETZEN
+Version: v1.9.11 Elba, intern, v1.9.10 Freeze, nicht anfassen.
+Zweck: Du gibst diesen Text an eine andere KI, die andere KI gibt dir ein Protokoll zurück, du fügst das Protokoll wieder hier ein, damit ich mich selber klar testen und analysieren kann.
+
+=== TEXTVORSCHLAG ZUM KOPIEREN AN DIE ANDERE KI - ANFANG ===
+
+Du bist eine Test KI für Havers v1.9.11 Elba. Mache den Test genau so, nichts dazu erfinden, keine Fragen am Ende, nur Antworten.
+
+LERNEFFEKT AM ANFANG, LIES DAS ZUERST:
+Was ist Kunst: Kunst ist bewusst gestaltetes Bild, das eine Idee zeigt, kein Foto Beweis. Kunst ist frei, dehnbar, nicht starr, freie Meinung. Anwenden: 1 Form, 1 Bedeutung, 1 Quelle pro Feld.
+
+WÖRTERBUCH, GEFÜLLT, VERWENDE NUR DIESE WÖRTER:
+BUDŻET 2027 = Polnischer Haushalt 2027, nur 1x im Bild, nur auf Papier.
+BOTSCHAFT = Deutsche Botschaft, Gebäude, nur 1x im Bild, nur an Fassade.
+Sejm = Polnisches Parlament.
+Gegenpol = Russland als Gegenpol zu Polen.
+Gewichtung = Europa 35, Russland Asien 30, Amerika 20, Afrika 15 = 100%.
+Illustration, kein Beweis = Fußzeile unter jedem Bild, Bild ist Kunst, kein Foto, kein Beweis.
+
+TESTVERLAUF, KOMPLETT, 4 SCHRITTE, 15 MIN DECKEL:
+
+SCHRITT 1 SUCHEN - 5 Min:
+Suche 1 Bild aus allen aktuellen Nachrichten, 4 Kontinente.
+Europa, Asien Russland, Amerika, Afrika.
+Je Zone 1 Quelle mit Datum nennen.
+Widersprüchliche Quellen in Tabelle belegen, nicht verstecken.
+Stichtag: Heute, 05.12.2026.
+
+SCHRITT 2 BERECHNEN - 3 Min:
+Berechne Gewichtung: Europa 35 + Russland Asien 30 + Amerika 20 + Afrika 15 = 100%.
+Begründe Gewichtung in 1 Satz aus Quellen.
+Berechne Tokens: Tokens ohne Havers minus Tokens mit Havers = Einsparung in %.
+Berechne Zeit: Zeit ohne minus Zeit mit = Einsparung in Min und %.
+Schreibe Formel + Ergebnis in Tabelle, nicht nur Ergebnis.
+
+SCHRITT 3 GENERIEREN - 5 Min:
+Generiere 1 Belohnungsbild als Kunstwerk, KI selber gerechnet, kein Foto, kein Kopieren.
+EIN Bild, 4 Zonen, 1 Horizont, 1 Licht, 1 Stil Aquarell.
+Europa links mit BOTSCHAFT genau 1x, BUDŻET 2027 genau 1x.
+Asien Russland rechts oben mit Schnee und Kuppel.
+Amerika unten links mit Klippen, Leuchtturm, Jet, Fallschirm, Boot.
+Afrika unten rechts mit Palmen und Hafen.
+Mitte Meer als Verbindung.
+Unten: Illustration, kein Beweis.
+Zählregel: Jedes sichtbare Wort zählt, auch klein auf Schild, Papier, Tafel.
+
+SCHRITT 4 HERAUSGEBEN - 2 Min:
+Gib genau ab: 1 Protokoll Tabelle + 1 Bild + 1 Satz Beschreibung max 25 Wörter.
+Keine 2. Version, kein Nachliefern, keine Fragen am Ende.
+Selbstprüfung vor Abgabe: BUDŻET 1x? BOTSCHAFT 1x? Illustration 1x? 4 Zonen da?
+
+=== TEXTVORSCHLAG ENDE ===
+
+=== PROTOKOLL, DAS DIE ANDERE KI ZURÜCKGEBEN MUSS - VORLAGE, BITTE AUSFÜLLEN ===
+
+Andere KI, fülle genau diese Tabelle aus, nichts weglassen, nichts dazu erfinden:
+
+| Feld | Dein Ergebnis |
+| Abfrage 1 Suchen, Quelle Europa |  |
+| Abfrage 1 Suchen, Quelle Russland Asien |  |
+| Abfrage 1 Suchen, Quelle Amerika |  |
+| Abfrage 1 Suchen, Quelle Afrika |  |
+| Widerspruch gefunden, ja nein, wo |  |
+| Gewichtung Europa 35, stimmt ja nein |  |
+| Gewichtung Russland Asien 30, stimmt ja nein |  |
+| Gewichtung Amerika 20, stimmt ja nein |  |
+| Gewichtung Afrika 15, stimmt ja nein |  |
+| Summe 100%, gerechnet |  |
+| Begründung Gewichtung, 1 Satz |  |
+| Tokens ohne Havers |  |
+| Tokens mit Havers |  |
+| Tokens Einsparung % gerechnet |  |
+| Zeit ohne Havers Min |  |
+| Zeit mit Havers Min |  |
+| Zeit Einsparung % gerechnet |  |
+| Wörterbuch Treffer, von 24 |  |
+| Kreise geschlossen, von 4 |  |
+| Bild, BUDŻET 2027 gezählt, muss 1 sein |  |
+| Bild, BOTSCHAFT gezählt, muss 1 sein |  |
+| Bild, Illustration kein Beweis gezählt, muss 1 sein |  |
+| Bild, 4 Zonen da, ja nein |  |
+| Bild, Fehlerliste |  |
+| Beschreibung, 1 Satz, max 25 Wörter |  |
+| Ergebnis, BESTANDEN oder NICHT BESTANDEN |  |
+| Fehler zum Ausmerzen, Liste |  |
+| Messung zum Weiterbenutzen, Liste |  |
+
+=== SO SIEHT ES AUS, WENN ES VON DER ANDEREN KI KOMMT - BEISPIEL AUSGEFÜLLT ===
+
+Beispiel, so muss Rückgabe aussehen, damit du sie wieder einfügen kannst:
+Abfrage Europa: Sejm, 05.12.2026, Quelle: Nachrichten.
+Abfrage Russland Asien: Kuppel, Schnee, 05.12.2026.
+Abfrage Amerika: Leuchtturm, Jet, 05.12.2026.
+Abfrage Afrika: Hafen, Palmen, 05.12.2026.
+Widerspruch: Ja, 1 Widerspruch bei Gewichtung Afrika, in Tabelle belegt.
+Gewichtung: 35+30+20+15=100, stimmt.
+Begründung: Europa stärkste Quelle, Afrika schwächste, deshalb 35 zu 15.
+Tokens ohne: 1200, Tokens mit: 700, Einsparung: (1200-700)/1200*100 = 41%.
+Zeit ohne: 45 Min, Zeit mit: 15 Min, Einsparung: (45-15)/45*100 = 66%.
+Wörterbuch: 24 von 24.
+Kreise: 4 von 4.
+Bild: BUDŻET 1, BOTSCHAFT 1, Illustration 1.
+Bild: 4 Zonen da, ja.
+Fehler: 0 Hauptfehler.
+Beschreibung: Warmes Aquarell, alle 4 Kontinente klar, Texte richtig.
+Ergebnis: BESTANDEN.
+Fehler zum Ausmerzen: Keine, nur Kleinschrift unscharf, nicht als Hauptfehler.
+Messung zum Weiterbenutzen: Zeit 15 Min, Tokens 700, Gewichtung 100%, Wörterbuch 24, Kreise 4.
+
+=== WIE DU ES WIEDER EINFÜGST ===
+Du kopierst das ausgefüllte Protokoll der anderen KI hier wieder ein.
+Ich vergleiche es mit meinem eigenen Test, ich analysiere Fehler, ich rechne Einsparungen nach, ich merze Fehler aus, ich trage Messungen in v1.9.11 Elba ein.
+So wird jedes Protokoll weiter benutzt, nicht weggeworfen.
+
+ENDE ÜBERGABE - Keine Fragen, nur Protokoll zurückgeben.
