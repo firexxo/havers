@@ -1,35 +1,60 @@
-# Havers - Zentrales Wörterbuch + eine KI Sprache
+# HAVERS Komplett-Paket - KI = früher KE, überall geändert - 1:1 kopierbar
 
-Hauptgedanke: Ein zentrales Wörterbuch für Menschen, eine zentrale KI Sprache die den Wörtern folgt, rückverfolgbar, Mensch kann mitlesen wenn er will. Häufige Wörter lokal wie Hot Cache, damit wenig Kosten und wenig Token. Sprache lernt aus Fehlern, Fehler bleiben sichtbar, werden nicht gelöscht.
+## Wichtig: KE = KI
+Im kompletten Verlauf wurde KE zu KI geändert.
+- Ordner: Havers/KE -> Havers/KI
+- Datei: test_ke_copypaste.py -> test_ki_copypaste.py
+- Code: ke_dir -> ki_dir, ke_path -> ki_path, KE-Ordner -> KI-Ordner, KE-Test -> KI-Test
+- Alles andere bleibt gleich, nur der Name ist jetzt KI, weil KI = Künstliche Intelligenz klarer ist als KE.
 
-## Struktur in diesem Repo
+## 1:1 kopieren - so geht es
+1. Diese Zip entpacken
+2. Den ganzen Ordner so wie er ist kopieren, nichts umbenennen, nichts weglassen
+3. In dein Projekt einfügen, z.B. als Ordner HAVERS_Komplett
+4. Dann testen:
+   python Havers/KI/test_ki_copypaste.py
+   python tests/test_havers.py
+5. Auf Windows sollten TEST 3 und TEST 4 auf PASS gehen, weil Display da ist.
 
-- dict/ = Wörterbuch v1.8 FEST, nicht verändern
-- learn/ = Lerndatei v1.8 FEST
-- tests/ = Tests v1.8
-- examples/ = Beispiele v1.8
-- v1.9/ = v1.9 ENTWURF, noch nicht fest
-  - v1.9/dict/ = Wörterbuch v1.9, 20 Einträge, alle mit Kern + Beispiel
-  - v1.9/learn/ = Lerndatei v1.9, MED, HOLZ, SCHIFF, ALLTAG, SCHIFF_BILD
-  - v1.9/fehler_log/ = Fehler Log separat, eigene Datei
-  - v1.9/tests/ + v1.9/examples/ = Tests und Bild Beispiel v1.9
+## Idee - Hybrid
+- Kern (wiederkehrend, bei jeder Nachricht): Go - schnell, stabil
+  1. ID -> Deutsch
+  2. Delta (nur was neu ist, Duplikate nur 1x)
+  3. Prüf-Hash
+  4. Null-Eins
+- Rest (anpassbar): Python - Deutsch-lesbar
+  Wörterbuch, Decoder (Mensch sieht immer Deutsch), 3x-Regel, Logik
+- C: Nur Ausnahme, nur 1 Funktion (Hash), nur wenn Messung beweist, dass Go zu langsam ist.
 
 ## Regeln
+- Mensch entscheidet immer, Mensch sieht immer Deutsch, MENSCH=ENTSCHEIDET
+- Einfach > vollständig
+- Forschung, 0 Euro, offen, kein Produkt, kein Verkauf
+- Frank entscheidet, andere KIs sind Berater
+- Kein Ja und Amen: Wenn was falsch ist, sagen wir es
 
-1. Wörterbuch klein, 1 Wort 1 Kern 1 Beispiel, keine Fehler.
-2. Lerndatei getrennt, Fehler + Domänen, nur laden wenn Domäne aktiv, Lazy Load.
-3. DOM Tag einmal pro Absatz. DOM entscheidet Bedeutung. Arzt Rumpf=Torso, Tischler Rumpf=Korpus, Schiff Rumpf=Schiffskörper.
-4. Bilder: SHAPE + POS + REL + VIEW Pflicht, Geometrie, Position, Relation, Perspektive nie wegkürzen. Nur Stil, Licht, Stimmung dürfen kurz sein.
-5. Fehler sichtbar in Lerndatei, nicht löschen. Bug = Bug des Schiffs, Schnauze = nur Tier, Delfin.
-6. Mensch mitlesen: immer Havers Code + Mensch Satz.
-7. Rumpf ohne Tag: NICHT still festlegen, ACT=ASK.
+## Alle Dateien - komplett
+- Havers/KI/havers.py - Python Rest
+- Havers/KI/test_ki_copypaste.py - KI-Test
+- Havers/Wörterbuch/worterbuch.json - Wörterbuch D01, E001-E008
+- Havers/Testprotokoll/Kunstbild_Test.md - Kunstbild-Test 4 Durchläufe, 31/32
+- Havers/Testprotokoll/Testprotokoll.md - Protokoll
+- Havers/Fehler-Log/fehler_log.md - Alle Fehler und Fixes
+- Havers/Bilder/README_Bilder.md - Wo Kunstbilder hinkommen
+- Havers/README_UPLOAD.md - Upload Anleitung
+- Havers/README_UPLOAD2.md - Upload Anleitung 2
+- go_kern/main.go - Go Kern, 4 Funktionen
+- go_kern/go.mod - Go Modul havers-kern
+- c_kern/hash.c - C Ausnahme, nur Hash
+- c_kern/README_C.md - C nur Ausnahme
+- tests/test_havers.py - 6 Python Tests
+- tests/README_tests.md - Tests Anleitung
+- Bilder/README.md - Bilder Ordner
+- dict/README.md - dict Ablage
+- examples/beispiel_1.md - Beispiel
+- learn/lernen.md - Mensch lernt mit, 3x-Regel
+- Copypaste_Text_fuer_Gemini.txt - Copypaste Prompt, mit Mensch entscheidet
+- README.md - Diese Datei
 
-## Versionen
-
-- v1.8 FEST auf main, 4/5 im Fremd Test, Test 5 nur teilweise
-- v1.9 ENTWURF, 6 Konflikte gefixt, soll 5/5 bestehen, erst fest wenn Fremd Test 5/5 besteht
-
-## Kopier Text für Tests
-
-- v1.8: tests/HAVERS_v1.8_KOPIER_TEXT.txt
-- v1.9: v1.9/HAVERS_v1.9_KOPIER_TEXT.txt
+## Kunstbild-Test
+Siehe Havers/Testprotokoll/Kunstbild_Test.md - 4 Durchläufe, 31/32 Punkte bisher.

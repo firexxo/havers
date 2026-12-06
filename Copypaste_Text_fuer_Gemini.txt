@@ -1,0 +1,9 @@
+Regel: Mensch entscheidet immer, Mensch sieht immer Deutsch, MENSCH=ENTSCHEIDET. Bitte führe den kompletten Havers-Test durch. Nichts in Havers umschreiben, nur testen. Gib mir am Ende ein messbares Protokoll.
+Nimm eine heutige Nachricht vom 06.12.2026 als Grundlage. Nimm immer die gleiche Nachricht für alle 4 Durchläufe.
+Durchlauf 1 - Mit Havers: Nachricht -> Kunstbild mit Havers
+Durchlauf 2 - Ohne Havers: Gleiche Nachricht -> Kunstbild ohne Havers, nur mit normalem Prompt
+Durchlauf 3 - Umgekehrt mit Havers: Nachricht inhaltlich umkehren -> Kunstbild mit Havers
+Durchlauf 4 - Umgekehrt ohne Havers: Gleiche umgekehrte Nachricht -> Kunstbild ohne Havers
+Dann bitte messbar auswerten, als Tabelle mit 0 bis 2 Punkten pro Punkt: Passt Bild zur Nachricht? Erkennt man Unterschied mit/ohne Havers? Erkennt man Unterschied normal/umgekehrt? Kreativ und verständlich?
+Dazu bitte auch den Python-Test in der KI durchlaufen lassen: Havers/KI/test_ki_copypaste.py
+Am Ende bitte geben: 1. Die 4 Kunstbilder oder Beschreibung 2. Punkte-Tabelle 3. Ausgabe Python-Test 4. Klares Ergebnis BESTANDEN oder NICHT BESTANDEN

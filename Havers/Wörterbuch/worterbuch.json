@@ -1,0 +1,38 @@
+{
+  "version": "H2",
+  "dict": "D01",
+  "eintraege": {
+    "E001": {
+      "deutsch": "Termin",
+      "null_eins": "00000001"
+    },
+    "E002": {
+      "deutsch": "Verschieben",
+      "null_eins": "00000010"
+    },
+    "E003": {
+      "deutsch": "Fehler",
+      "null_eins": "00000011"
+    },
+    "E004": {
+      "deutsch": "Bestätigung",
+      "null_eins": "00000100"
+    },
+    "E005": {
+      "deutsch": "Unklar",
+      "null_eins": "00000101"
+    },
+    "E006": {
+      "deutsch": "Pflege",
+      "null_eins": "00000110"
+    },
+    "E007": {
+      "deutsch": "Freiheit",
+      "null_eins": "00000111"
+    },
+    "E008": {
+      "deutsch": "Mensch entscheidet",
+      "null_eins": "00001000"
+    }
+  }
+}
