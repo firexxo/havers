@@ -3,7 +3,6 @@ from datetime import datetime
 import multiprocessing, os
 from pathlib import Path
 import sys, traceback
-
 def _run_isolated_ki_check(ki_dir_str: str, result_queue):
     orig = list(sys.path)
     try:
@@ -26,7 +25,6 @@ def _run_isolated_ki_check(ki_dir_str: str, result_queue):
         result_queue.put({"ok": False, "error": f"{type(exc).__name__}: {exc}"})
     finally:
         sys.path[:] = list(dict.fromkeys(orig))
-
 def _clipboard_roundtrip(sample_text: str):
     if os.name != "nt" and not os.environ.get("DISPLAY") and not os.environ.get("WAYLAND_DISPLAY"):
         return "SKIP", "Kein Display verfügbar"
@@ -43,7 +41,6 @@ def _clipboard_roundtrip(sample_text: str):
         if root is not None:
             try: root.destroy()
             except Exception: pass
-
 def main() -> int:
     init=list(sys.path); results=[]
     script=Path(__file__).resolve(); ki_dir=script.parent; havers_dir=ki_dir.parent
@@ -81,12 +78,19 @@ def main() -> int:
             results.append(("TEST 4", s2, f"Umlaute/Zahlen/Leerzeilen ({d2})" if s2=="PASS" else f"Umlaute lokal OK; Clipboard {d2}" if s2=="SKIP" else d2))
         else: results.append(("TEST 4","FAIL","Testmuster unvollständig"))
         ts=datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        try:
+            proto.write_text("test\n", encoding="utf-8")
+            test5_status, test5_detail = "PASS", f"Protokoll: {proto}"
+        except Exception as e:
+            test5_status, test5_detail = "FAIL", str(e)
+        results.append(("TEST 5", test5_status, test5_detail))
         lines=[f"Testprotokoll KI / CopyPaste — {ts}", f"Arbeitsverzeichnis: {havers_dir}", f"KI-Verzeichnis: {ki_dir}", "-"*60]
         for n,s,d in results: lines.append(f"[{s}] {n}: {d}")
         lines.append("-"*60)
         try:
-            proto.write_text("\n".join(lines)+"\n", encoding="utf-8"); results.append(("TEST 5","PASS",f"Protokoll: {proto}"))
-        except Exception as e: results.append(("TEST 5","FAIL",str(e)))
+            proto.write_text("\n".join(lines)+"\n", encoding="utf-8")
+        except Exception as e:
+            print(f"Warnung Protokoll schreiben: {e}")
         for n,s,d in results: print(f"[{s}] {n}: {d}")
         return 1 if any(s=="FAIL" for _,s,_ in results) else 0
     finally:
