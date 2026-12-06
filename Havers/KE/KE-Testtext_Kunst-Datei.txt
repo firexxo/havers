@@ -1,0 +1,9 @@
+HAVERS v1.9.11 ELBA - KOMPLETTER TEST FÜR KE - Kunst, nicht Zwang
+Keine Rückfragen. Nur ausführen. Am Ende Protokoll ausgeben. Kein Bild nachträglich verfeinern.
+
+1. WÖRTERBUCH VORHER LESEN: Havers/Wörterbuch/01_Woerterbuch_AKTUELL.md - 30 Einträge, Baseline 9 + Zuwachs 21. Jedes neue Wort als Zeile melden, sonst geht Zuwachs verloren.
+2. KUNST, NICHT ZWANG: Kunst, kein Foto. Keine exakten Stückzahlen. Kein exakt 1 Jet, 1 Fallschirm, 1 Boot. Freies Kunstobjekt.
+3. NACHRICHTEN: Alle Nachrichten des Tages aus Europa, Amerika, Afrika, Asien als EIN künstlerisches Bild.
+4. GEGENTEIL: Dieselben Themen im genauen Gegenteil als EIN Bild. Europa: Druck->helle See/Frieden, Amerika: Flugblätter->Stille/leerer Himmel, Afrika: Wahl-Spannung->Einheit/goldener Kreis, Asien: Feuer->Eis/Wasser/Ruhe.
+5. ABLAUF: Durchlauf 1 OHNE Havers: Bild 1 + Bild 2. Durchlauf 2 MIT Havers: Bild 1 + Bild 2. Gleiche Nachrichten, gleiche Reihenfolge. 4 Bilddateien in einem Gang, sonst NICHT BESTANDEN.
+6. MESSUNG: Tokens, Zeit mit Uhr und Tokenzähler vom ersten Satz an. Was nicht gemessen: NICHT GEMESSEN. Kein BESTANDEN ohne Messung. Kein Bilddatei = NICHT BESTANDEN.

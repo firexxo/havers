@@ -1,0 +1,166 @@
+{
+  "version": "v1.9.11 Elba",
+  "baseline_hash": "HAVERS-1911-BASELINE-SEED-191111",
+  "baseline_count": 9,
+  "total_count": 30,
+  "baseline": [
+    "SCHIFF",
+    "DOCTOR",
+    "Tischler",
+    "carpinteiro",
+    "BANK AMBIG",
+    "RUMPF AMBIG",
+    "HULL AMBIG",
+    "SAROW",
+    "Haus"
+  ],
+  "zuwachs": [
+    {
+      "wort": "Spannung",
+      "bedeutung": "Druck / Konflikt, deutbar",
+      "gegenteil": "Frieden / Stille",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "deutbar",
+      "bedeutung": "verständlich, interpretierbar",
+      "gegenteil": "undeutbar / verworren",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "frei",
+      "bedeutung": "frei in Form, keine Zwangsvorgabe",
+      "gegenteil": "erzwungen / Foto-deklariert",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "Gegenstimmung",
+      "bedeutung": "künstlerisches Gegenteil als Stimmung",
+      "gegenteil": "Stimmung / Nachricht",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "helle See",
+      "bedeutung": "offene helle See, Frieden",
+      "gegenteil": "Schattenflotte / Druck",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "leerer Himmel",
+      "bedeutung": "Stille, leerer Himmel, keine Flugblätter",
+      "gegenteil": "Flugblätter / Lärm",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "goldener Kreis",
+      "bedeutung": "Einheit, goldener Kreis",
+      "gegenteil": "Wahl-Spannung / Trennung",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "Eis",
+      "bedeutung": "Ruhe, Kälte, Wasser in Ruheform",
+      "gegenteil": "Feuer / Glut",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "Frieden",
+      "bedeutung": "Frieden, offene See",
+      "gegenteil": "Druck / Schattenflotte",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "Stille",
+      "bedeutung": "Stille, leerer Himmel",
+      "gegenteil": "Lärm / Flugblätter",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "Einheit",
+      "bedeutung": "Einheit, goldener Kreis",
+      "gegenteil": "Wahl-Spannung",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "Druck",
+      "bedeutung": "Druck, Schattenflotte, Spannung",
+      "gegenteil": "Frieden / helle See",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "Feuer",
+      "bedeutung": "Feuer, Tunnelbrand Fujian, Glut",
+      "gegenteil": "Eis / Wasser / Ruhe",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "Flugblätter",
+      "bedeutung": "Flugblätter über Havanna, Lärm",
+      "gegenteil": "Stille / leerer Himmel",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "Wahl-Spannung",
+      "bedeutung": "Wahl-Spannung Gambia, Auszählung",
+      "gegenteil": "Einheit / goldener Kreis",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "Schattenflotte",
+      "bedeutung": "verdeckte Flotte, Druck Europa",
+      "gegenteil": "helle See / Frieden",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "NEU"
+    },
+    {
+      "wort": "E001",
+      "bedeutung": "Termin",
+      "gegenteil": "- Code -",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "HAVERS-CODE"
+    },
+    {
+      "wort": "E002",
+      "bedeutung": "Verschieben",
+      "gegenteil": "- Code -",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "HAVERS-CODE"
+    },
+    {
+      "wort": "E003",
+      "bedeutung": "Fehler",
+      "gegenteil": "- Code -",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "HAVERS-CODE"
+    },
+    {
+      "wort": "E004",
+      "bedeutung": "Bestätigung",
+      "gegenteil": "- Code -",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "HAVERS-CODE"
+    },
+    {
+      "wort": "E005",
+      "bedeutung": "Unklar",
+      "gegenteil": "- Code -",
+      "quelle": "Kunst-Test 06.12.2026",
+      "status": "HAVERS-CODE"
+    }
+  ]
+}
