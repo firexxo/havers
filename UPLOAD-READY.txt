@@ -1,0 +1,14 @@
+HAVERS Test Paket V2.3, uploadfertig
+Stand: 07.12.2026, für Upload morgen früh
+GitHub-Check: Kein öffentlich indexiertes Repo unter github.com/firexxo/havers gefunden am 06.12.2026. Paket geht von leerem Repo aus.
+Inhalt: Alle Dateien in dieser ZIP direkt in Repo-Root hochladen, Ordner-Struktur bleibt erhalten.
+Fehlende Dateien, jetzt drin:
+- Testprotokoll.txt, echter Lauf, leer, nicht Simulation
+- Anhang-A.md, echte Datei zum Ausfüllen, nicht nur Vorlage
+- havers.py, echter Einstiegspunkt, warnt dass Beispiel aktiv ist
+- .github/workflows/test.yml, CI läuft pytest automatisch
+- LICENSE, MIT
+- UPLOAD-READY.txt, diese Datei
+Nicht drin, bewusst: Echter HAVERS-Code, echter Commit-Hash, echte 12 Bilder, echte Transkripte. Diese entstehen erst nach Upload und echtem Lauf.
+Reihenfolge Upload: Siehe UPLOAD-ANLEITUNG-GitHub.md
+Danach: Anhang-A.md füllen, Pre-Reg ausfüllen, dann erst Test starten.

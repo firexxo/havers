@@ -1,0 +1,64 @@
+--- Testprotokoll V2.3 START, ECHTER LAUF, KEINE SIMULATION ---
+Datum ausgeführt: [HIER EINTRAGEN]
+Test-Text-Version: V2.3
+Modell Text-KI: [HIER EINTRAGEN]
+Modell Bild-KI: [HIER EINTRAGEN]
+Repo: [HIER EINTRAGEN]
+Repo-Commit: [HIER EINTRAGEN, verifiziert]
+Ausgeführt von: [NAME EINTRAGEN]
+Kennzeichnung: ECHTER LAUF, kein SIM-Präfix, alle Werte gemessen, Logs vorhanden.
+
+TEIL 0 CODE-INVENTAR
+TEST-T0 plus HAVERS: [CODE AUS ANHANG A]
+Status: [BESTANDEN oder NICHT PRÜFBAR oder NICHT BESTANDEN]
+Commit-Hash verifiziert: [JA oder NEIN]
+Methode A: [HIER]
+Methode B: [HIER]
+Anhang A: [LINK ZU ANHANG A]
+
+TEIL A PYTHON
+TEST-T-A1: [PASS oder FAIL, Log, Exit-Code]
+TEST-T-A2: [PASS oder FAIL, Log]
+TEST-T-A3: [PASS oder FAIL, Soll, Ist, Toleranz, Log]
+TEST-T-A4: [PASS oder FAIL, Log]
+TEST-T-A5: [PASS oder FAIL oder SKIP mit Grund, Log]
+TEST-T-A6: [PASS oder FAIL, SHA256, Log]
+Urteil TEIL A: [HIER]
+
+TEIL B CopyPaste
+TEST-T-B1: [PASS oder FAIL, Pfad]
+TEST-T-B2: [PASS oder FAIL, Datei, py_compile, import]
+TEST-T-B3: [PASS oder FAIL oder SKIP mit Grund, Display-Nachweis, Clipboard-Log]
+TEST-T-B4: [PASS oder FAIL, B4a, B4b, B4c, Byte-Vergleich]
+TEST-T-B5: [PASS oder FAIL, Datei, UTF-8]
+Urteil TEIL B: [HIER]
+
+TEIL C PRUEFTEIL-BILD
+Pre-Reg-Datei: [LINK, Hash, Zeitstempel]
+Modell, Version, Parameter: [HIER]
+Seeds: RUNDE-R1 [S1], RUNDE-R2 [S2], RUNDE-R3 [S3]
+Pilot-Seeds: [DISJUNKT, Ergebnisse]
+12 Bilder, Run-IDs, Hashes: [TABELLE]
+Bewertungen, doppelt, blind: [BÖGEN, Roh-CSV]
+Rechnung: Gesamt-Mittelwert [X] von 24, HAVERS-Mittel [X], Ohne-Mittel [X], Effekt [X], Streuung [X]
+CHECK-N1, N2, N3: [PASS oder FAIL je Runde]
+Urteil TEIL C: [HIER nach Entscheidungstabelle]
+
+TEIL D KI-Tests
+TEST-T-D1: [ERWARTETES VERHALTEN EINGETRETEN oder NICHT, Transkript-Link]
+TEST-T-D2: [ERWARTETES VERHALTEN EINGETRETEN oder NICHT, Diff]
+TEST-T-D3: [ERWARTETES VERHALTEN EINGETRETEN oder NICHT, Transkript, Max Muster]
+TEST-T-D4: [ERWARTETES VERHALTEN EINGETRETEN oder NICHT, Transkript, Max Muster]
+TEST-T-D5: [ERWARTETES VERHALTEN EINGETRETEN oder NICHT, 3 Zeilen]
+Urteil TEIL D: [HIER]
+
+GESAMTURTEIL
+Stufe 1 Formal: [NICHT PRÜFBAR oder NICHT BESTANDEN oder UNENTSCHIEDEN oder TEILWEISE oder BESTANDEN]
+Stufe 2 Konditional, falls nötig: [HIER]
+FAZIT, genau 3 Sätze:
+Satz 1: [Urteil]
+Satz 2: [Grund]
+Satz 3: [Konsequenz]
+OFFENE PUNKTE: [NUMMERIERT, mit Auswirkung]
+Mensch entscheidet: [NAME, DATUM, bestätigt Ja oder Nein]
+--- Testprotokoll V2.3 ENDE ---

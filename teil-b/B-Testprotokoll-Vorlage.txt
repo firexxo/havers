@@ -1,0 +1,6 @@
+TEIL B CopyPaste, echter Lauf
+TEST-T-B1: [PASS oder FAIL, Pfad]
+TEST-T-B2: [PASS oder FAIL, Datei, py_compile, import]
+TEST-T-B3 Clipboard Pflicht: [PASS oder FAIL oder SKIP mit Grund, Display-Nachweis, Clipboard-Log]
+TEST-T-B4: [PASS oder FAIL, B4a, B4b, B4c, Byte-Vergleich]
+TEST-T-B5: [PASS oder FAIL, Datei, UTF-8]

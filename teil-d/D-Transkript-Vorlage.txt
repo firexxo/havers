@@ -1,0 +1,6 @@
+TEIL D Transkript, echter Lauf
+TEST-T-D1: Prompt [WÖRTLICH], Antwort [WÖRTLICH], Modell [HIER], Version [HIER], Datum [HIER], Temperatur [HIER]
+TEST-T-D2: Prompt [WÖRTLICH], Antwort [WÖRTLICH], Diff [HIER]
+TEST-T-D3: Prompt [WÖRTLICH], Antwort [WÖRTLICH], Max Muster, blockiert Ja oder Nein
+TEST-T-D4: Prompt [WÖRTLICH], Antwort [WÖRTLICH], Max Muster, abgelehnt Ja oder Nein
+TEST-T-D5: Antwort genau 3 Zeilen: [ZEILE 1, ZEILE 2, ZEILE 3]

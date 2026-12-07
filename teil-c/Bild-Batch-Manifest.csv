@@ -1,0 +1,2 @@
+Run-ID,Datum_Uhrzeit,Seed,Prompt-Hash,Zelle,Runde,Mit_Ohne,Nachricht,Bilddatei,SHA256,Status
+SIM-001,SIM-2026-12-06-10-00,SIM-11,SIM-HASH,C1a,R1,Mit,normal,SIM-Bild-A.png,SIM-HASH-001,Simulation

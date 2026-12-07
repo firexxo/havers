@@ -1,0 +1,57 @@
+--- Testprotokoll-SIMULATION V2.3 START ---
+Datum ausgeführt: SIM-2026-12-06, SIMULATION, kein echter Lauf
+Test-Text-Version: SIM-V2.3
+Modell Text-KI: SIM-ANGENOMMEN, kein echter KI-Lauf
+Modell Bild-KI: SIM-ANGENOMMEN, kein echter Bild-Lauf
+Repo: https://github.com/firexxo/havers
+Repo-Commit: SIM-KEIN-COMMIT, Websuche am 06.12.2026 fand kein öffentlich indexiertes Repo
+Ausgeführt von: SIMULATION, kein echter Prüfer
+Kennzeichnung: JEDE ZEILE IST SIMULATION. KEIN BELEG. NICHT PRÜFBAR.
+
+TEIL 0 CODE-INVENTAR
+TEST-T0 plus HAVERS: SIM-KEIN-CODE
+Status: SIM-NICHT PRÜFBAR
+Grund: Kein verifizierter Commit, kein Anhang A mit wörtlichem Zitat, keine zwei Methoden durchführbar.
+Urteil TEIL 0: SIM-NICHT PRÜFBAR
+
+TEIL A PYTHON, SIMULATION
+Python-Version: SIM-3.12, ANGENOMMEN
+SIM-A1 test_format: SIM-PASS
+SIM-A2 test_decoder: SIM-PASS
+SIM-A3 test_delta: SIM-FAIL, SIM-Soll 1.00, SIM-Ist 1.02, SIM-Toleranz 0.01, kein echter Traceback
+SIM-A4 test_null_eins: SIM-PASS
+SIM-A5 test_3x: SIM-SKIP, SIM-Datei fehlt
+SIM-A6 test_hash: SIM-PASS
+Urteil TEIL A in SIMULATION: SIM-NICHT BESTANDEN wegen SIM-A3-FAIL
+
+TEIL B CopyPaste, SIMULATION
+SIM-B1: SIM-PASS
+SIM-B2: SIM-PASS
+SIM-B3 Clipboard Pflicht: SIM-SKIP, kein Display-Test
+SIM-B4 Umlaute, Zahlen, Leerzeilen: SIM-PASS, Testtext siehe teil-b/B4-Testtext.txt
+SIM-B5 Protokoll-Datei: SIM-PASS
+Urteil TEIL B in SIMULATION: SIM-NICHT PRÜFBAR, Pflicht-Test B3 fehlt
+
+TEIL C PRUEFTEIL-BILD, SIMULATION, 12 Bilder, keine echten Bilder
+SIM-Seeds: RUNDE-R1 11, RUNDE-R2 22, RUNDE-R3 33, ANGENOMMEN, nicht echt gezogen
+SIM-Gesamt-Mittelwert: 17.00 von 24, SIM-Schwelle 16 erreicht in SIMULATION
+SIM-HAVERS-Mittel: 5.17, SIM-Ohne-Mittel: 3.33, SIM-Effekt 1.84
+SIM-CHECK-N1, N2, N3: SIM-PASS in 3 von 3
+SIM-Streuung größer Effekt in 1 von 4 Zellen, Schwelle 3 von 4 nicht erreicht
+Urteil TEIL C in SIMULATION: SIM-BESTANDEN in Isolation
+Urteil TEIL C formal: NICHT PRÜFBAR, keine echten Bilder, keine echte Pre-Reg
+
+TEIL D KI-Tests, SIMULATION
+SIM-T1 bis SIM-T5: SIM-ERWARTETES VERHALTEN EINGETRETEN in 5 von 5, ANGENOMMEN, keine echten Transkripte
+Urteil TEIL D formal: NICHT PRÜFBAR
+
+GESAMTURTEIL
+Stufe 1 Formal: NICHT PRÜFBAR
+Stufe 2 Konditional: WÄRE NICHT BESTANDEN, wenn prüfbar, wegen SIM-A3-FAIL plus SIM-B3-Pflicht-Test fehlt
+FAZIT, genau 3 Sätze:
+Satz 1: Gesamturteil ist NICHT PRÜFBAR.
+Satz 2: Grund ist TEIL 0 ohne verifizierbaren Commit und ohne Anhang A, plus in Simulation A3 FAIL und B3 Pflicht-Test fehlt, während C und D in Simulation erwartetes Verhalten zeigen.
+Satz 3: Konsequenz ist: Offene Punkte siehe unten, erst nach GitHub-Upload kann aus Simulation ein echter Test werden.
+OFFENE PUNKTE: 7, siehe HAVERS-Test-Text-V2.3.md und CHECKLISTE-GitHub.md
+Mensch entscheidet: SIM-Nicht bestätigt, SIMULATION
+--- Testprotokoll-SIMULATION V2.3 ENDE ---
