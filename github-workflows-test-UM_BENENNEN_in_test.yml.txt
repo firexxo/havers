@@ -1,0 +1,21 @@
+name: HAVERS Test
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python -m pytest tests/ -v
+
+ANLEITUNG:
+Diese Datei heisst in der ZIP extra so, weil Handys Dateien mit Punkt am Anfang oft verstecken.
+Auf GitHub so hochladen:
+1. Auf GitHub: Add file > Create new file
+2. Als Pfad eingeben: .github/workflows/test.yml
+3. Inhalt dieser Datei (ohne den ANLEITUNG-Teil unten) reinkopieren
+4. Commit
+Oder: Datei hochladen und dann auf GitHub in den Ordner .github/workflows/ verschieben und in test.yml umbenennen.

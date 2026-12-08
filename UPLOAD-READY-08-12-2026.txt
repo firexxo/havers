@@ -1,0 +1,29 @@
+HAVERS - UPLOAD-READY 08.12.2026
+================================
+
+Schon auf GitHub (29 Dateien, geprueft):
+Alle 29 sichtbaren Dateien aus der letzten ZIP sind oben.
+Siehe 00_CHECK_NACH_UPLOAD_08-12-2026.md fuer die Einzelliste.
+
+Jetzt noch hochladen (diese ZIP, 5 Dateien):
+1. gitignore-UM_BENENNEN_in_.gitignore.txt -> auf GitHub umbenennen in .gitignore
+2. github-workflows-test-UM_BENENNEN_in_test.yml.txt -> auf GitHub als .github/workflows/test.yml anlegen
+3. 00_CHECK_NACH_UPLOAD_08-12-2026.md
+4. UPLOAD-READY-08-12-2026.txt
+5. CHECKLISTE-NACHCHECK-08-12-2026.md
+
+NICHT hochladen / NICHT ueberschreiben:
+- Anhang-A.md (wenn schon gefuellt)
+- Testprotokoll.txt (wenn schon echter Lauf drin)
+- Testprotokoll-SIMULATION.txt
+- README.md (schon V2.3 oben)
+
+Noch fehlt als Inhalt, nicht als Datei:
+- Echter HAVERS-Code in Anhang A
+- Pre-Reg ausgefuellt
+- 12 echte Bilder (Teil C, nach Pre-Reg)
+- 5 echte Transkripte (Teil D)
+- Testprotokoll ausgefuellt (nach echtem Lauf)
+
+Commit-Vorschlag:
+Nachcheck 08.12.2026: .gitignore + CI-Workflow + Check-Datei, 29 Dateien schon oben

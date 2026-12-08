@@ -1,0 +1,18 @@
+# HAVERS - nicht hochladen
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+ANLEITUNG:
+Diese Datei heisst in der ZIP extra so, weil Handys Dateien mit Punkt am Anfang oft verstecken.
+Auf GitHub so hochladen:
+1. Datei hochladen
+2. Auf GitHub auf die Datei tippen > Rename / Umbenennen
+3. Umbenennen in: .gitignore
+Fertig.
