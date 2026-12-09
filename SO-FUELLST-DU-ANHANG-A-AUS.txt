@@ -1,0 +1,45 @@
+SO FUELLST DU ANHANG A AUS - Kurz-Anleitung fuer Handy
+======================================================
+
+1. Datei in der ZIP oeffnen: Anhang-A-SO-AUSFUELLEN-mit-Code-Beispiel.md
+2. Lies das BEISPIEL, dann ersetze die Stellen mit [HIER...] mit deinem echten Code
+3. Auf GitHub hochladen als: Anhang-A.md (alte Datei ueberschreiben)
+
+Die 6 Teile, in Reihenfolge:
+
+TEIL 1 - Wo liegt der Code?
+Schreib: Dateiname + Ordner + Commit-Hash
+Beispiel: havers_example.py, /, d059747...
+Echt: z.B. Havers/havers.py, /Havers, dein Commit
+
+TEIL 2 - ENCODE, mit Code
+Deinen ENCODE-Code 1 zu 1 reinkopieren zwischen ```python und ```
+Beispiel-Code in der Datei ist nur BEISPIEL: return "HAVERS-KURZ:" + text
+Dein echter Code kommt darunter in das leere Feld.
+
+TEIL 3 - DECODE, mit Code
+Gleich wie Teil 2, nur DECODE.
+Beispiel-Code: Prefix HAVERS-KURZ: abziehen
+Dein echter Code kommt in das leere Feld.
+
+TEIL 4 - Woerterbuch / Lern-Datei
+Schreib: Woerterbuch-Datei + Lern-Datei + Anzahl Eintraege
+Beispiel: HAVERS_Sprache_v1.8_WOERTERBUCH_LERNDATEI_GETRENNT.md, learn/, 120
+Wenn keins da: "Kein Woerterbuch vorhanden" schreiben, nicht erfinden.
+
+TEIL 5 - BEISPIEL vs ECHT
+Immer dazu schreiben:
+- havers_example.py = NUR BEISPIEL
+- Echter Code = deine Datei oder "Kein echter Code vorhanden"
+- Solange nur Beispiel: nur SIMULATION / DRY-RUN, nie BESTANDEN
+
+TEIL 6 - Bestaetigung
+Datum + Name eintragen: 08.12.2026, Frank Havers
+
+FERTIG?
+Alle 6 Haken in der Datei abhaken, dann darf der Test starten.
+
+WICHTIG:
+- Echten Code nie umschreiben, immer 1 zu 1 kopieren
+- Beispiel-Code nie als echten Code ausgeben
+- Wenn du mir deinen echten Code schickst (aus Havers/, c_kern/, go_kern/ oder dict/), trage ich ihn dir 1 zu 1 in Anhang A ein.
