@@ -1,0 +1,29 @@
+HAVERS FIX v1.9.12 - SO HOCHLADEN
+==================================
+
+3 Dateien in dieser ZIP:
+
+1. Anhang-A.md
+   -> Auf GitHub hochladen als Anhang-A.md, alte Datei ueberschreiben
+
+2. go_kern_main_FIX.go
+   -> Auf GitHub hochladen als go_kern/main.go, alte Datei ueberschreiben
+   -> Auf GitHub: Ordner go_kern oeffnen, Datei main.go oeffnen, Edit, Inhalt dieser Datei reinkopieren, Commit
+   -> Oder: Datei hochladen und umbenennen in main.go, in Ordner go_kern verschieben
+
+3. havers_decoder.py
+   -> Auf GitHub hochladen als havers_decoder.py, NEU in Root
+   -> Das ist der Python-Decoder, damit Mensch Deutsch sieht
+
+Commit-Vorschlag:
+FIX v1.9.12: E009 Nicht + Validierung + DeltaEntfernt + Python-Decoder
+
+Danach:
+- Auf GitHub pruefen: go_kern/main.go muss jetzt E009 enthalten, havers_decoder.py muss in Root sein, Anhang-A.md muss FIX v1.9.12 sagen
+- Dann erst ist der FIX wirklich oben. Vorher steht auf GitHub noch der alte Code.
+
+Was wurde gefixt:
+- E009 = Nicht, NullEins 00001001, normal vs umgekehrt unterscheidbar
+- Validierung: E999, seq -1 / 10000, | und Komma werden mit FEHLER abgewiesen
+- DeltaEntfernt: zeigt auch Loeschung
+- Python-Decoder: prueft Hash, NFC, gibt Deutsch zurueck
