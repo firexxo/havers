@@ -1,0 +1,50 @@
+00 - WOHIN GEHOERT WAS - NICHT HOCHLADEN, NUR WEGWEISER
+=========================================================
+Diese Datei NICHT auf GitHub hochladen. Nur lesen, dann löschen oder behalten.
+
+ZIP = Repo-Struktur. ZIP-Root = GitHub-Root. Kein Oberordner.
+
+In dieser ZIP:
+- go_kern/main.go
+  -> Auf GitHub: Ordner go_kern öffnen, Datei main.go hochladen, alte ÜBERSCHREIBEN
+  -> Danach Root-Datei go_kern_main_FIX.go auf GitHub LÖSCHEN (sonst 2 Kerne)
+
+- havers_decoder.py
+  -> Auf GitHub: Root, Datei hochladen, alte ÜBERSCHREIBEN
+
+- Anhang-A.md
+  -> Auf GitHub: Root, Datei hochladen, alte ÜBERSCHREIBEN
+
+- teil-c/Pre-Reg-FIX-v1.9.13.md
+  -> Auf GitHub: Ordner teil-c öffnen, Datei hochladen, NEU (nicht überschreiben, gab es noch nicht)
+
+- TESTS-v1.9.13.md
+  -> Auf GitHub: Root, NEU hochladen (Testfälle, zum Nachprüfen)
+
+- TESTPROTOKOLL-v1.9.13.md
+  -> Auf GitHub: Root, NEU hochladen (leere Vorlage, nach Test ausfüllen)
+
+- CHECKLISTE-v1.9.13.md
+  -> Auf GitHub: Root, NEU hochladen (Abhaken nach Upload)
+
+- ERWARTUNGSWERTE.txt
+  -> Auf GitHub: Root, NEU hochladen (6 PRÜF zum Abgleichen)
+
+- SO-HOCHLADEN-v1.9.13.txt
+  -> Auf GitHub: Root, NEU hochladen (Anleitung)
+
+WICHTIG: ZIP selbst NIEMALS auf GitHub hochladen. GitHub entpackt ZIP nicht.
+Immer: ZIP auf Handy entpacken, dann 1 Datei = 1 Upload, immer erst Ziel-Ordner auf GitHub öffnen, dann Add file > Upload files.
+
+Nach Upload, 2-Minuten-Check:
+1. Pfad muss sein: havers/go_kern/main.go, NICHT havers/main.go, NICHT havers/go_kern_main_FIX.go
+2. go_kern/main.go öffnen: oben muss v1.9.13 stehen, E014 Muster muss drin sein, mehr als 12 Zeilen (alt war 12 Zeilen, 1,46 KB)
+3. Root: go_kern_main_FIX.go muss WEG sein
+4. teil-c/Pre-Reg-FIX-v1.9.13.md muss da sein, Bild01 PRÜF cfce95dcdb7c6310 muss drin stehen
+
+- check.py
+  -> Auf GitHub: Root, NEU hochladen
+- test-ergebnisse/README.md + VORLAGE.txt
+  -> Auf GitHub: Ordner test-ergebnisse/ öffnen (neu anlegen wenn fehlt), NEU hochladen
+- test-ergebnisse/TESTERGEBNIS-*.txt
+  -> Erst nach python check.py --save erzeugen, prüfen, dann hochladen. Nie direkt pushen.

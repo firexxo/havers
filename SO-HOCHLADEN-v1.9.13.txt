@@ -1,0 +1,35 @@
+HAVERS FIX v1.9.13 KOMPLETT - SO HOCHLADEN - Handy-Anleitung
+===========================================================
+
+1. ZIP auf Handy entpacken (Dateien-App, ZIP antippen, Entpacken)
+   - Du siehst dann Ordner: go_kern/, teil-c/, und Dateien in Root
+   - ZIP selbst NIEMALS auf GitHub hochladen, GitHub entpackt ZIP nicht
+
+2. Auf GitHub, immer erst Ziel-Ordner öffnen, dann Add file > Upload files
+   - go_kern/main.go: Ordner go_kern öffnen, Datei hochladen, alte ÜBERSCHREIBEN
+   - havers_decoder.py: Root, alte ÜBERSCHREIBEN
+   - Anhang-A.md: Root, alte ÜBERSCHREIBEN
+   - teil-c/Pre-Reg-FIX-v1.9.13.md: Ordner teil-c öffnen, NEU hochladen
+   - TESTS-v1.9.13.md, TESTPROTOKOLL-v1.9.13.md, CHECKLISTE-v1.9.13.md, ERWARTUNGSWERTE.txt, SO-HOCHLADEN-v1.9.13.txt: Root, NEU hochladen
+   - 00-WOHIN-GEHOERT-WAS.txt: NICHT hochladen, nur Wegweiser
+
+3. Alte Dateien auf GitHub löschen
+   - go_kern_main_FIX.go in Root löschen
+   - SO-HOCHLADEN-FIX-v1.9.12.txt in Root löschen (optional)
+
+4. Commit: FIX v1.9.13 KOMPLETT: 14 Einträge + Deutsch-Parser + Pre-Reg Teil C + LEER + HMAC + Pfad-Fix
+
+5. Nach Upload, 2-Minuten-Check (siehe 00-WOHIN-GEHOERT-WAS.txt und CHECKLISTE-v1.9.13.md)
+   - Pfad muss sein: havers/go_kern/main.go
+   - go_kern/main.go muss v1.9.13 + E014 Muster enthalten
+   - teil-c/Pre-Reg muss Bild01 PRÜF cfce95dcdb7c6310 enthalten
+
+Was wurde gefixt (alles in v1.9.13):
+- Wörterbuch 14, Deutsch-Parser, Pre-Reg Teil C, LEER, doppelte Negation, HMAC, NFC, ß bleibt ß, NullEins = Binär-Zähler, Grammatik ignoriert, MENSCH=ENTSCHEIDET Pflicht
+
+
+NEU: check.py + test-ergebnisse/
+- check.py in Root hochladen, NEU
+- test-ergebnisse/README.md + VORLAGE.txt in Ordner test-ergebnisse/ hochladen, NEU
+- Nach Upload: python check.py laufen lassen, muss BESTANDEN 36/36 sagen
+- Mit --save: python check.py --save --ki META-AI schreibt test-ergebnisse/TESTERGEBNIS-....txt, dann prüfen und hochladen. KI pusht nie direkt, Mensch entscheidet.
