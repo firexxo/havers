@@ -1,0 +1,70 @@
+NÄCHSTER TEST - HAVERS v1.9.13 - FÜR ANDERE KIs
+=================================================
+Bitte kopiere diesen Text 1:1 an die nächste KI (Gemini, Grok, ChatGPT, andere).
+Nicht kürzen, nicht umformulieren. Jede KI testet unabhängig.
+
+Repo: https://github.com/firexxo/havers
+Stand: Commit 391c434fa3c81bba4e810dab84ee502619621854, 29 Commits, Datum 10.12.2026
+Version: FIX v1.9.13 KOMPLETT + check.py + test-ergebnisse/
+
+WAS IST HAVERS?
+HAVERS ist eine kompakte KI-Sprache: Deutsch -> IDs (E001-E014) -> HaversFormat H2|D01|C01|seq|data|PRÜF:xxxx|MENSCH=ENTSCHEIDET -> Decoder zurück zu Deutsch.
+Wörterbuch 14: E001 Termin, E002 Verschieben, E003 Fehler, E004 Bestätigung, E005 Unklar, E006 Pflege, E007 Freiheit, E008 Mensch entscheidet, E009 Nicht, E010 Montag, E011 Muss, E012 Werden, E013 Max, E014 Muster.
+Regeln: Parser Deutsch->IDs, Grammatik (der/die/das/am/an/im/in/zu/und/ist) ignoriert, E009 negiert NUR nächste ID, [E009,E003,E009,E005] = erlaubt, nur [E009,E009] nebeneinander = FEHLER, LEER für leer, LEER und "" beide = leer, NFC, ß bleibt ß (kein SS, kein Casefold), HMAC optional (mit Secret = HMAC-SHA256, ohne = SHA256), MENSCH=ENTSCHEIDET Pflicht-Suffix, nie Auto-Freigabe.
+
+VORBEFUND (aus Testbericht 10.12.2026, TEILWEISE):
+- check.py in Root da, test-ergebnisse/ Ordner da, TESTS / TESTPROTOKOLL / CHECKLISTE / ERWARTUNGSWERTE / Anhang-A da
+- FEHLER: Pre-Reg-FIX-v1.9.13.md steht in ROOT, sollte in teil-c/ stehen
+- FEHLER: 00-WOHIN-GEHOERT-WAS.txt steht in ROOT, sollte NICHT hochgeladen werden
+- FEHLER: go_kern_main_FIX.go + SO-HOCHLADEN-FIX-v1.9.12.txt stehen noch in Root, sollten GELÖSCHT sein
+- Inhalt von go_kern/main.go, havers_decoder.py, check.py, teil-c/Pre-Reg ist NICHT VERIFIZIERT, nur Existenz. Letzter verifizierter Stand vor Upload war go_kern/main.go 12 Zeilen, nur E001-E008.
+
+DEIN AUFTRAG - 5 SCHRITTE, NICHTS PUSHEN:
+1. Frisch klonen, nicht nur Liste lesen:
+   git clone https://github.com/firexxo/havers.git
+   git log -1 --oneline
+   Prüfe: Ist Commit 391c434? Wenn nicht, nenne deinen Commit.
+
+2. Ausführen, volle Ausgabe speichern:
+   python check.py
+   python check.py --save --ki <DEIN-KI-NAME>
+   - <DEIN-KI-NAME> nur A-Z 0-9 -, z.B. GEMINI, GROK, CHATGPT
+   - check.py schreibt: test-ergebnisse/TESTERGEBNIS-<KI>-<JJJJ-MM-TT-HHMMSS>.txt
+   - Bestehende Datei NIE überschreiben, neuen Namen nehmen (-1, -2 anhängen)
+   - Erwartung: 36/36 BESTANDEN, Exit 0. Wenn weniger, ist es NICHT BESTANDEN, nenne alle FEHLER.
+
+3. Inhalt prüfen, nicht nur Existenz - Öffne und lies:
+   - go_kern/main.go: Enthält v1.9.13? E001-E014 alle da? DeutschZuIDs? LEER? menschentscheidet? Wieviele Zeilen?
+   - havers_decoder.py: Enthält v1.9.13? deutsch_zu_ids? menschentscheidet? LEER-kompatibel?
+   - check.py: Enthält --save --ki? 36 Checks?
+   - teil-c/Pre-Reg-FIX-v1.9.13.md: Ist Datei in teil-c/ da? Enthält Bild01 PRÜF cfce95dcdb7c6310?
+   - Falsch platzierte / nicht gelöschte Dateien aus Vorbefund gegenprüfen: Pre-Reg in Root? 00-Datei da? go_kern_main_FIX.go da? SO-HOCHLADEN-FIX-v1.9.12.txt da?
+
+4. Parser + PRÜF selbst nachrechnen (nicht nur check.py glauben):
+   - "Der Termin am Montag muss verschoben werden." -> [E001,E010,E011,E002,E012]
+   - "Der Termin am Montag muss nicht verschoben werden." -> [E001,E010,E011,E009,E002,E012]
+   - "Mensch entscheidet." -> [E008] (Phrase, Reihenfolge bleibt)
+   - "Max Muster: Keine Pflege, nicht Freiheit." -> [E013,E014,E009,E006,E009,E007]
+   - Bild01: H2|D01|C01|0001|E001,E010,E011,E002,E012|PRÜF:cfce95dcdb7c6310|MENSCH=ENTSCHEIDET
+   - Bild03: H2|D01|C01|0003|E001,E010,E011,E009,E002,E012|PRÜF:e33cbf7048f819ca|MENSCH=ENTSCHEIDET
+   - Bild05: H2|D01|C01|0005|E003,E005|PRÜF:2b04490422c62467|MENSCH=ENTSCHEIDET
+   - Bild07: H2|D01|C01|0007|E009,E003,E009,E005|PRÜF:c17c15329a61aaf3|MENSCH=ENTSCHEIDET
+   - Bild09: H2|D01|C01|0009|E013,E014,E006,E007|PRÜF:1640405d85f3f1cf|MENSCH=ENTSCHEIDET
+   - Bild11: H2|D01|C01|0011|E013,E014,E009,E006,E009,E007|PRÜF:f06606fffa00b158|MENSCH=ENTSCHEIDET
+   - LEER: H2|D01|C01|0042|LEER|PRÜF:e73be16d57e21383|MENSCH=ENTSCHEIDET
+   - Alt: H2|D01|C01|0042|E001,E002|PRÜF:55822af1ca7515e1|MENSCH=ENTSCHEIDET
+
+5. Nichts pushen / committen. Kein Token in Chat. Kein direkter Upload auf GitHub.
+   Ergebnis nur als Datei / Text an Mensch geben. Mensch entscheidet über Freigabe.
+   MENSCH=ENTSCHEIDET: Ob Version freigegeben wird, entscheidet Mensch, nie KI.
+
+WAS DU ZURÜCKGEBEN MUSST - Kurz + vollständig:
+- Urteil: BESTANDEN / TEILWEISE / NICHT BESTANDEN / NICHT PRÜFBAR
+- 3 Zeilen: (1) check.py-Output (x/y, BESTANDEN/NICHT), (2) abweichende Dateien (Soll vs Ist), (3) fehlende Prüfung (was du nicht prüfen konntest)
+- Dann: Volle check.py-Ausgabe + Datei-Inhalte, die du geprüft hast
+- Ehrlich: Wenn du eine Datei nicht lesen konntest, schreibe NICHT VERIFIZIERT, erfinde keinen Inhalt.
+
+Dateiname für dein Ergebnis (wenn du Datei erzeugst):
+test-ergebnisse/TESTERGEBNIS-<DEIN-KI-NAME>-<JJJJ-MM-TT-HHMMSS>.txt
+Beispiel: test-ergebnisse/TESTERGEBNIS-GEMINI-2026-12-10-143022.txt
+Nie überschreiben, nie löschen, nie direkt pushen.
