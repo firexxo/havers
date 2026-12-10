@@ -1,0 +1,11 @@
+KI: <KI-NAME, z.B. META-AI>
+Datum: <JJJJ-MM-TT-HHMMSS>
+Version: v1.9.13
+Commit auf GitHub: <Commit-Hash, z.B. d4f172b>
+Befehl: python check.py --save --ki <KI-NAME>
+==================================================
+[Hier volle check.py-Ausgabe einfügen, unverändert]
+==================================================
+GESAMT: BESTANDEN / NICHT BESTANDEN (x/y)
+URTEIL: BESTANDEN / NICHT BESTANDEN
+Mensch entscheidet über Freigabe.
