@@ -1,0 +1,16 @@
+{
+  "_HINWEIS": "VORLAGE - KEIN ECHTER INHALT. Echte Eintraege einsetzen, BEISPIEL loeschen.",
+  "version": "v1.8",
+  "status": "FEST",
+  "bereiche": [
+    "Basis"
+  ],
+  "entries": [
+    {
+      "id": "BEISPIEL_EINTRAG_BITTE_LOESCHEN",
+      "wort": "BEISPIEL",
+      "bedeutung": "NUR PLATZHALTER, KEIN ECHTER EINTRAG",
+      "hinweis": "Diesen Eintrag loeschen und durch echte Eintraege ersetzen"
+    }
+  ]
+}

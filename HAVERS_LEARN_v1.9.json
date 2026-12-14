@@ -1,0 +1,12 @@
+{
+  "_HINWEIS": "VORLAGE - Mit echten Lern-Eintraegen fuellen.",
+  "version": "v1.9",
+  "status": "ENTWURF",
+  "learn_entries": [
+    {
+      "id": "BEISPIEL_LERN_EINTRAG_BITTE_LOESCHEN",
+      "thema": "BEISPIEL",
+      "hinweis": "Platzhalter, durch echten Eintrag ersetzen"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "_HINWEIS": "VORLAGE - KEIN ECHTER INHALT. Echte Eintraege einsetzen, BEISPIEL loeschen.",
+  "version": "v1.9",
+  "status": "ENTWURF",
+  "bereiche": [
+    "MED",
+    "HOLZ",
+    "SCHIFF",
+    "ALLTAG",
+    "SCHIFF_BILD"
+  ],
+  "entries": [
+    {
+      "id": "BEISPIEL_EINTRAG_BITTE_LOESCHEN",
+      "wort": "BEISPIEL",
+      "bedeutung": "NUR PLATZHALTER, KEIN ECHTER EINTRAG",
+      "hinweis": "Diesen Eintrag loeschen und durch echte Eintraege ersetzen"
+    }
+  ]
+}
