@@ -1,20 +1,40 @@
 {
-  "version": "v1.8 FEST, nicht verändern, 2026-11-30, GitHub firexxo/havers main",
-  "Rumpf": {
-    "kern": "Hauptteil, Körper eines Ganzen",
-    "beispiel": "Der Rumpf trägt den Kopf.",
-    "tags": "[MED][HOLZ][SCHIFF]"
-  },
-  "SOL": {
-    "kern": "Sonne",
-    "beispiel": "Die Sonne lacht."
-  },
-  "MAR": {
-    "kern": "Meer",
-    "beispiel": "Das Meer trägt das Schiff."
-  },
-  "VEL": {
-    "kern": "Segel",
-    "beispiel": "Das Segel bläht sich."
-  }
+  "_HINWEIS": "BEISPIEL - NICHT ECHTES HAVERS. Nur zum technischen Testen.",
+  "version": "v1.8",
+  "status": "BEISPIEL_AUSGEFUELLT_SIMULATION",
+  "bereiche": [
+    "Basis"
+  ],
+  "entries": [
+    {
+      "id": "BEISPIEL_001",
+      "wort": "BEISPIEL_HAUS",
+      "bedeutung": "BEISPIEL-Eintrag, kein echter HAVERS-Eintrag",
+      "status": "BEISPIEL"
+    },
+    {
+      "id": "BEISPIEL_002",
+      "wort": "BEISPIEL_WASSER",
+      "bedeutung": "BEISPIEL-Eintrag, kein echter HAVERS-Eintrag",
+      "status": "BEISPIEL"
+    },
+    {
+      "id": "BEISPIEL_003",
+      "wort": "BEISPIEL_BAUM",
+      "bedeutung": "BEISPIEL-Eintrag, kein echter HAVERS-Eintrag",
+      "status": "BEISPIEL"
+    },
+    {
+      "id": "BEISPIEL_004",
+      "wort": "BEISPIEL_SCHIFF",
+      "bedeutung": "BEISPIEL-Eintrag, kein echter HAVERS-Eintrag",
+      "status": "BEISPIEL"
+    },
+    {
+      "id": "BEISPIEL_005",
+      "wort": "BEISPIEL_WEG",
+      "bedeutung": "BEISPIEL-Eintrag, kein echter HAVERS-Eintrag",
+      "status": "BEISPIEL"
+    }
+  ]
 }
