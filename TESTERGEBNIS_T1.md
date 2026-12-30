@@ -1,0 +1,46 @@
+# HAVERS T1 Lern-Test Ergebnis
+
+Datum: 27.12.2026
+Ablauf: 3 KIs kodieren Deutsch in Kurzform, andere KIs übersetzen blind zurück.
+Mensch prüft die Bedeutung.
+
+## Ergebnis 20 Sätze
+
+- **Richtig: 10** - Sätze 1, 3, 10, 11, 12, 13, 14, 16, 17, 18
+- **Teilweise: 7** - Sätze 2, 4, 5, 6, 15, 19, 20
+  Kern stimmt, ein Teil fehlt, zum Beispiel Quittung, fertig machen, zeigen.
+- **Unvollständig: 3** - Sätze 7, 8, 9
+  Wichtige Wörter fehlten im Wörterbuch, zum Beispiel kommt, Zahl, regnet.
+
+## Was das Wörterbuch gelernt hat
+
+Fehlende Wörter als Vorschlag für v0.2, Mensch muss bestätigen:
+
+| Deutsch | Vorschlag Kurzform | Grund |
+|---|---|---|
+| Quittung | QUITT | Satz 2 fehlte |
+| im Ordner | ORDNER | Satz 2 fehlte |
+| alle | ALLE | Satz 4 fehlte |
+| voraussichtlich | VORAUSS | Satz 5, [UNS] hat teilweise geholfen |
+| fertig machen | FERT-MACH | Satz 6 fehlte |
+| gesagt | GESAGT | Satz 7 fehlte |
+| kommt | KOMMT | Satz 7 fehlte |
+| Zahl | ZAHL | Satz 8 fehlte |
+| genau weiß ich nicht | GENAU-NICHT | Satz 8 fehlte |
+| regnet | REGNET | Satz 9 fehlte |
+| nicht | NICHT | Satz 9 fehlte |
+| Dokument | DOK | Satz 10 fehlte |
+| Teil | TEIL | Satz 10 fehlte |
+| annehmen | ANNEHM | Satz 11 fehlte |
+| zeigen | ZEIG | Satz 19 fehlte |
+
+## Korrekturen
+
+- Satz 13 ist `[ENT]`, nicht `[BLOCK]`. Stopp selbst prüfen ist Entscheidung, kein Blocken.
+- Satz 20 braucht ein Fragezeichen: `GEL? NOCH-UNS?` Sonst wird aus Frage eine Aussage.
+- Satz 4: `LIST TEILN` wurde Teilnehmerliste. Besser: `LIST SEND ALLE TEILN`.
+
+## Nächster Schritt
+
+Mensch bestätigt die neuen Wörter. Dann Wörterbuch v0.2 und Test wiederholen.
+Ziel: Mehr als 10 richtig, weniger als 3 unvollständig.
