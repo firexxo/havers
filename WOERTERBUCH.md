@@ -1,6 +1,6 @@
-# HAVERS Wörterbuch v0.2 - lernend im Test
+# HAVERS Wörterbuch v0.1 - lernend im Test
 
-Stand: Testversion v0.2, vom Menschen bestätigt am 27.12.2026. Nicht endgültig.
+Stand: Testversion. Nicht endgültig.
 Regel: Kein Code wird erfunden und sofort fest. Erst Vorschlag, Mensch bestätigt, dann fest.
 
 ## So lernt das Wörterbuch
@@ -61,30 +61,6 @@ Regel: Kein Code wird erfunden und sofort fest. Erst Vorschlag, Mensch bestätig
 | gelernt | GEL | LERN | neu | 0 | 0 |
 | noch unsicher | NOCH-UNS | UNS | neu | 0 | 0 |
 | geblockt | BLOCK | BLOCK | neu | 0 | 0 |
-
-
-## Neu in v0.2, vom Menschen bestätigt
-
-| Deutsch | Kurzform | Bereich | Status | Richtig | Fehler |
-|---|---|---|---|---|---|
-| Quittung | QUITT | SACH | neu | 0 | 0 |
-| im Ordner | ORDNER | SACH | neu | 0 | 0 |
-| alle | ALLE | SACH | neu | 0 | 0 |
-| voraussichtlich | VORAUSS | UNS | neu | 0 | 0 |
-| fertig machen | FERT-MACH | SACH | neu | 0 | 0 |
-| gesagt | GESAGT | SACH | neu | 0 | 0 |
-| kommt | KOMMT | SACH | neu | 0 | 0 |
-| Zahl | ZAHL | SACH | neu | 0 | 0 |
-| genau weiß ich nicht | GENAU-NICHT | UNS | neu | 0 | 0 |
-| regnet | REGNET | SACH | neu | 0 | 0 |
-| nicht | NICHT | UNS | neu | 0 | 0 |
-| Dokument | DOK | SACH | neu | 0 | 0 |
-| Teil | TEIL | SACH | neu | 0 | 0 |
-| annehmen | ANNEHM | ENT | neu | 0 | 0 |
-| zeigen | ZEIG | SACH | neu | 0 | 0 |
-
-Korrekturen aus T1: Satz 13 ist [ENT] nicht [BLOCK]. Frage braucht ?. Liste an alle: LIST SEND ALLE TEILN.
-Siehe TESTERGEBNIS_T1.md: 10 richtig, 7 teilweise, 3 unvollständig.
 
 ## Beispielpaare für T1 und T2
 

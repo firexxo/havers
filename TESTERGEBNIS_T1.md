@@ -44,3 +44,16 @@ Fehlende Wörter als Vorschlag für v0.2, Mensch muss bestätigen:
 
 Mensch bestätigt die neuen Wörter. Dann Wörterbuch v0.2 und Test wiederholen.
 Ziel: Mehr als 10 richtig, weniger als 3 unvollständig.
+
+## Ergebnis v0.2, nach Bestätigung durch den Menschen
+
+- **Richtig: 16**
+- **Teilweise: 4** - Sätze 4, 7, 15, 20. Kern stimmt, Person oder Richtung noch unklar.
+- **Unvollständig: 0**
+
+Vergleich:
+- v0.1: 10 richtig, 7 teilweise, 3 unvollständig
+- v0.2: 16 richtig, 4 teilweise, 0 unvollständig
+
+Gelernt: 15 neue Wörter haben die 3 unvollständigen Sätze behoben.
+Noch offen für v0.3: Personenwörter ich/du/er/wir, Richtung an alle, Frage wer.
