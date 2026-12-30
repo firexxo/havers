@@ -44,3 +44,33 @@ Fehlende Wörter als Vorschlag für v0.2, Mensch muss bestätigen:
 
 Mensch bestätigt die neuen Wörter. Dann Wörterbuch v0.2 und Test wiederholen.
 Ziel: Mehr als 10 richtig, weniger als 3 unvollständig.
+
+## Ergebnis v0.2, nach Bestätigung durch den Menschen
+
+- **Richtig: 16**
+- **Teilweise: 4** - Sätze 4, 7, 15, 20. Kern stimmt, Person oder Richtung noch unklar.
+- **Unvollständig: 0**
+
+Vergleich:
+- v0.1: 10 richtig, 7 teilweise, 3 unvollständig
+- v0.2: 16 richtig, 4 teilweise, 0 unvollständig
+
+Gelernt: 15 neue Wörter haben die 3 unvollständigen Sätze behoben.
+Noch offen für v0.3: Personenwörter ich/du/er/wir, Richtung an alle, Frage wer.
+
+## Ergebnis v0.3 Personensätze
+
+Getestet: Sätze 4, 7, 11, 15, 20.
+- **Richtig: 3** - 4 Liste an alle Teilnehmer, 7 Er hat gesagt er kommt später, 15 Nein anders möchte ich.
+- **Teilweise: 2** - 11 ob fehlt als Wort, 20 was/heute fehlt.
+
+Gelernt: Personenwörter reparieren Richtung und Person.
+Noch offen v0.4: ob, was, heute.
+
+## Ergebnis v0.4
+
+Getestet Sätze 11 und 20, beide blind genau richtig zurückübersetzt:
+- 11 Ich entscheide morgen, ob wir das Angebot annehmen.
+- 20 Was habe ich heute gelernt, was ist noch unsicher?
+
+Lernkurve: v0.1 10/20 richtig, v0.2 16/20 richtig, v0.3 Personen repariert, v0.4 letzte 2 Sätze genau.
