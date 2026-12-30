@@ -19,7 +19,7 @@ Blockt bei Regelverstoß. Der Mensch entscheidet.
 
 ## Deutsch-Block
 Jede Antwort endet mit dem festen Deutsch-Block.
-Siehe DEUTSCH-BLOCK.md.
+Siehe DEUTSCH-BLOCK.md und GRENZREGELN.md.
 
 ## Sicherheit und Transparenz
 Überblick zu Sicherheit, Transparenz, EU AI Act Art. 5 und Art. 50, DSGVO.
