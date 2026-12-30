@@ -1,0 +1,81 @@
+# HAVERS Wörterbuch v0.1 - lernend im Test
+
+Stand: Testversion. Nicht endgültig.
+Regel: Kein Code wird erfunden und sofort fest. Erst Vorschlag, Mensch bestätigt, dann fest.
+
+## So lernt das Wörterbuch
+
+1. Wort kommt im Testsatz vor: Treffer zählen.
+2. Rückübersetzung richtig, Mensch prüft: **richtig +1**
+3. Rückübersetzung falsch: **Fehler +1**, Code wird geprüft.
+4. **3x richtig und 0 Fehler: Status fest.**
+5. **2x falsch: Status prüfen**, Mensch entscheidet neu.
+6. Neues Wort ohne Code: Vorschlag machen, Status **neu**, Mensch bestätigt oder lehnt ab.
+7. Jede Änderung bekommt eine neue Version, zum Beispiel v0.1, v0.2.
+
+## Bereiche
+
+- `[SACH]` Sachliches
+- `[UNS]` Unsicher / fehlt etwas
+- `[ENT]` Mensch entscheidet
+- `[HERZ]` Herzlichkeit
+- `[LERN]` Lernschritt
+- `[BLOCK]` Geblockt
+
+## Wörterbuch
+
+| Deutsch | Kurzform | Bereich | Status | Richtig | Fehler |
+|---|---|---|---|---|---|
+| bitte | BIT | SACH | neu | 0 | 0 |
+| prüfen | PRF | SACH | neu | 0 | 0 |
+| Raum | RAUM | SACH | neu | 0 | 0 |
+| morgen | MORG | SACH | neu | 0 | 0 |
+| frei | FREI | SACH | neu | 0 | 0 |
+| Rechnung bezahlt | RECH-BEZ | SACH | neu | 0 | 0 |
+| Termin verschoben | TERM-VERSCH | SACH | neu | 0 | 0 |
+| senden | SEND | SACH | neu | 0 | 0 |
+| Liste | LIST | SACH | neu | 0 | 0 |
+| Teilnehmer | TEILN | SACH | neu | 0 | 0 |
+| Paket kommt an | PAK-ANK | SACH | neu | 0 | 0 |
+| Freitag | FR | SACH | neu | 0 | 0 |
+| Einladung | EINL | SACH | neu | 0 | 0 |
+| Samstag | SA | SACH | neu | 0 | 0 |
+| wie besprochen | WIE-BESPR | UNS | neu | 0 | 0 |
+| später | SPAET | UNS | neu | 0 | 0 |
+| ungefähr | UNGEF | UNS | neu | 0 | 0 |
+| vielleicht | VIELL | UNS | neu | 0 | 0 |
+| fast fertig | FAST-FERT | UNS | neu | 0 | 0 |
+| fehlt noch | FEHLT | UNS | neu | 0 | 0 |
+| ich entscheide | ICH-ENT | ENT | neu | 0 | 0 |
+| Angebot | ANGEB | ENT | neu | 0 | 0 |
+| Möglichkeit zeigen | MOEGL-ZEIG | ENT | neu | 0 | 0 |
+| auswählen | AUSW | ENT | neu | 0 | 0 |
+| Stopp, selbst prüfen | STOPP-SELBST | ENT | neu | 0 | 0 |
+| ja, weiter | JA-WEIT | ENT | neu | 0 | 0 |
+| nein, anders | NEIN-AND | ENT | neu | 0 | 0 |
+| langsam erklären | LANGS-ERKL | HERZ | neu | 0 | 0 |
+| ich lerne noch | LERN-NOCH | LERN | neu | 0 | 0 |
+| Angst, falsch zu machen | ANGST-FALSCH | HERZ | neu | 0 | 0 |
+| danke, verstanden | DANK-VERST | HERZ | neu | 0 | 0 |
+| Beispiel ohne echte Daten | BSP-OHNE-DATEN | LERN | neu | 0 | 0 |
+| gelernt | GEL | LERN | neu | 0 | 0 |
+| noch unsicher | NOCH-UNS | UNS | neu | 0 | 0 |
+| geblockt | BLOCK | BLOCK | neu | 0 | 0 |
+
+## Beispielpaare für T1 und T2
+
+| Nr. | Original Deutsch | Kurzform | Rückübersetzung |
+|---|---|---|---|
+| 1 | Bitte prüfe, ob der Raum morgen um 10 Uhr frei ist. | [SACH] BIT PRF RAUM MORG 10U FREI? | Bitte prüfen, ob Raum morgen 10 Uhr frei ist. |
+| 6 | Mach die Einladung für Samstag fertig, wie besprochen. | [UNS] EINL SA FERT? WIE-BESPR FEHLT | Einladung Samstag fertig machen, wie besprochen, etwas fehlt. |
+| 13 | Stopp, erst möchte ich das selbst prüfen. | [ENT] STOPP-SELBST PRF | Stopp, Mensch prüft selbst. |
+| 17 | Ich habe Angst, etwas falsch zu machen. | [HERZ] ANGST-FALSCH | Angst, etwas falsch zu machen. |
+| 20 | Was habe ich heute gelernt, und was ist noch unsicher? | [LERN] GEL? NOCH-UNS? | Was gelernt, was noch unsicher? |
+
+## Lernprotokoll im Test
+
+| Datum | Satz Nr. | Code | Richtig? | Mensch bestätigt? | Neuer Status |
+|---|---|---|---|---|---|
+|  |  |  | ja / nein | ja / nein | neu / fest / prüfen |
+
+Jede Antwort endet mit dem Deutsch-Block. Siehe DEUTSCH-BLOCK.md.
