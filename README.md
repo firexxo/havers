@@ -2,31 +2,34 @@
 
 HAVERS - Offene KI-Sprache, Forschung, offen. Miteinander ist besser als Alleingang.
 
-## Wofuer HAVERS steht
-Offen, verstaendlich, Miteinander, Herzlichkeit, Verantwortung.
+## Wofür HAVERS steht
+Offen, verständlich, Miteinander, Herzlichkeit, Verantwortung.
 
-## Wie HAVERS arbeitet - Ueberblick
-- Kurzform fuer KIs
-- Deutsch fuer Menschen
-- Lernschritt fuer den Menschen
+## Wie HAVERS arbeitet - Überblick
+- Kurzform für KIs
+- Deutsch für Menschen
+- Lernschritt für den Menschen
 
-## Was HAVERS macht - Bereiche im Ueberblick
-Sachliches, KI-Zustand, Gelerntes, Gedaechtnis, Herzlichkeit, Pruefung.
+## Was HAVERS macht - Bereiche im Überblick
+Sachliches, KI-Zustand, Gelerntes, Gedächtnis, Herzlichkeit, Prüfung.
 
 ## Wie HAVERS reagiert
-Verstaendlich, ehrlich, freundlich. Fragt nach, wenn unsicher.
-Blockt bei Regelverstoss. Der Mensch entscheidet.
+Verständlich, ehrlich, freundlich. Fragt nach, wenn unsicher.
+Blockt bei Regelverstoß. Der Mensch entscheidet.
+
+## Deutsch-Block
+Jede Antwort endet mit dem festen Deutsch-Block.
+Siehe DEUTSCH-BLOCK.md.
 
 ## Sicherheit und Transparenz
-Ueberblick zu Sicherheit, Transparenz, EU AI Act Art. 5 und Art. 50, DSGVO.
+Überblick zu Sicherheit, Transparenz, EU AI Act Art. 5 und Art. 50, DSGVO.
 
 ## Was HAVERS nicht tut
-Keine versteckten Entscheidungen. Keine Taeschung.
-Keine Umgehung von Regeln. Keine Entscheidung ohne Menschen,
-wo ein Mensch entscheiden muss.
+Keine versteckten Entscheidungen. Keine Täuschung.
+Keine Umgehung von Regeln.
 
 ## Beobachten und Testen
-Siehe BEISPIEL_FUER_BEOBACHTER.md und das oeffentliche Handbuch (PDF).
+Siehe BEISPIEL_FUER_BEOBACHTER.md und das öffentliche Handbuch (PDF).
 
 ## Lizenz
 CC BY-SA 4.0 - siehe LICENSE.
