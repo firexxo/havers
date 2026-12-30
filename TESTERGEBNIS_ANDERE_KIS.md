@@ -18,3 +18,13 @@ Korrektur: TEST_TEIL_B_BLIND.md enthält nur Kurzform und Wörterbuch, keine Ori
 Teil B mit dieser Datei wiederholen für ehrlichen Blindtest.
 
 Mensch entscheidet: Teil A und C bestanden, Teil B vorläufig bestanden, Blind-Wiederholung offen.
+
+## ChatGPT Teil B blind wiederholt, nur Kurzform ohne Originale
+
+- **17 richtig**
+- **3 teilweise:** Satz 15 Nein fehlte in Rückübersetzung, Satz 16 mir fehlte, Satz 18 verkürzt Danke verstanden.
+- **0 unvollständig**
+- Alle 20 als sicher markiert, Deutsch-Block vorhanden.
+
+Damit ist Teil B ehrlich blind bestanden. Bedeutung bleibt erhalten.
+Mensch entscheidet: ChatGPT HAVERS Test v0.4 bestanden, Teil A, B blind und C 4/4.
